@@ -1,12 +1,1496 @@
 {
- "generatedAt": "2026-12-19T12:30:07.917Z",
+ "generatedAt": "2026-12-20T12:35:58.486Z",
  "added": {
-  "civitai": 25,
+  "civitai": 19,
   "x-api": 0,
   "x-list": 0
  },
  "total": 500,
  "prompts": [
+  {
+   "id": "civitai-152181567",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152181567",
+   "author": "koyan0418439",
+   "authorUrl": "https://civitai.com/user/koyan0418439",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/875f989d-7526-48f6-be86-3e1a9e391e66/width=640/875f989d-7526-48f6-be86-3e1a9e391e66.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/875f989d-7526-48f6-be86-3e1a9e391e66/original=true/875f989d-7526-48f6-be86-3e1a9e391e66.jpeg",
+   "width": 2496,
+   "height": 3328,
+   "prompt": "zidiusArt, A colossal calico cat stretches sleepily across several floating rooftops above a tiny city, with small chimneys and balconies revealing its enormous scale. The cat's curved back forms a sweeping diagonal above the buildings. Vibrant traditional transparent watercolor on white cold-pressed paper, with clean luminous burnt orange, charcoal blue, warm ochre and turquoise pigments. Layer soft wet-on-wet passages beneath energetic dry-brush gestures, dragged pigment, skipping bristle marks and irregular exposed paper tooth. Directional broken fur strokes merge into bold sloping cloud and rooftop marks; use a few flicked pigments around the tail and leave gaps between floating buildings. Combine precise focal forms with loose expressive peripheral shapes. Leave roughly 45–55% bare white paper, with unequal open areas and all four outer edges unpainted. Use the negative space within and around the action; terminate colored strokes in broken natural edges. No painted rectangular background, smooth vignette, opaque paint, border, typography or signature.",
+   "settings": "Steps 8 · CFG 1 · er_sde_simple · 2496×3328",
+   "modelHint": "Krea 2 (Krea2)_krea2TurboRawINT8_krea2TurboINT8",
+   "modelLabel": "Krea 2 · (Krea2)_krea2TurboRawINT8_krea2TurboINT8",
+   "baseModel": "Krea 2",
+   "likes": 1290,
+   "createdAt": "2026-12-14T13:45:56.580Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Poster & type",
+   "segments": [
+    [
+     "zidiusArt,",
+     "subject"
+    ],
+    [
+     "A colossal calico cat stretches sleepily across several floating rooftops above a tiny city,",
+     "subject"
+    ],
+    [
+     "with small chimneys and balconies revealing its enormous scale.",
+     "subject"
+    ],
+    [
+     "The cat's curved back forms a sweeping diagonal above the buildings.",
+     "subject"
+    ],
+    [
+     "Vibrant traditional transparent watercolor on white cold-pressed paper,",
+     "mood"
+    ],
+    [
+     "with clean luminous burnt orange,",
+     "subject"
+    ],
+    [
+     "charcoal blue,",
+     "subject"
+    ],
+    [
+     "warm ochre and turquoise pigments.",
+     "mood"
+    ],
+    [
+     "Layer soft wet-on-wet passages beneath energetic dry-brush gestures,",
+     "subject"
+    ],
+    [
+     "dragged pigment,",
+     "subject"
+    ],
+    [
+     "skipping bristle marks and irregular exposed paper tooth.",
+     "subject"
+    ],
+    [
+     "Directional broken fur strokes merge into bold sloping cloud and rooftop marks;",
+     "subject"
+    ],
+    [
+     "use a few flicked pigments around the tail and leave gaps between floating buildings.",
+     "subject"
+    ],
+    [
+     "Combine precise focal forms with loose expressive peripheral shapes.",
+     "subject"
+    ],
+    [
+     "Leave roughly 45–55% bare white paper,",
+     "subject"
+    ],
+    [
+     "with unequal open areas and all four outer edges unpainted.",
+     "subject"
+    ],
+    [
+     "Use the negative space within and around the action;",
+     "format"
+    ],
+    [
+     "terminate colored strokes in broken natural edges.",
+     "subject"
+    ],
+    [
+     "No painted rectangular background,",
+     "format"
+    ],
+    [
+     "smooth vignette, opaque paint, border,",
+     "subject"
+    ],
+    [
+     "typography or signature.",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152143763",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152143763",
+   "author": "RisingV",
+   "authorUrl": "https://civitai.com/user/RisingV",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4f454128-db04-484e-92ce-fbc0859beb7d/width=640/4f454128-db04-484e-92ce-fbc0859beb7d.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4f454128-db04-484e-92ce-fbc0859beb7d/original=true/4f454128-db04-484e-92ce-fbc0859beb7d.jpeg",
+   "width": 1024,
+   "height": 2024,
+   "prompt": "OCCULTINK, high contrast, graphic novel illustration, sharp angular geometry, heavy ink linework, cel shading, a cute black cat with green eyes sitting, a light shining from the front, casting the shadow of the cat on the ground and the wall behind. The shadow is displaying a horrifying beast with sharp teeth and claws. Red and black coloration.,",
+   "settings": "Steps 10 · CFG 1 · Euler · 1024×2024",
+   "modelHint": "Krea 2 krea2TurboOfficialComfy_krea2RawInt8Convrot",
+   "modelLabel": "Krea 2 · krea2TurboOfficialComfy_krea2RawInt8Convrot",
+   "baseModel": "Krea 2",
+   "likes": 1219,
+   "createdAt": "2026-12-14T04:20:08.785Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "OCCULTINK,",
+     "subject"
+    ],
+    [
+     "high contrast,",
+     "subject"
+    ],
+    [
+     "graphic novel illustration,",
+     "style"
+    ],
+    [
+     "sharp angular geometry,",
+     "format"
+    ],
+    [
+     "heavy ink linework,",
+     "style"
+    ],
+    [
+     "cel shading,",
+     "subject"
+    ],
+    [
+     "a cute black cat with green eyes sitting,",
+     "subject"
+    ],
+    [
+     "a light shining from the front,",
+     "light"
+    ],
+    [
+     "casting the shadow of the cat on the ground and the wall behind.",
+     "light"
+    ],
+    [
+     "The shadow is displaying a horrifying beast with sharp teeth and claws.",
+     "light"
+    ],
+    [
+     "Red and black coloration.,",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152094517",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152094517",
+   "author": "Lady_Luminous",
+   "authorUrl": "https://civitai.com/user/Lady_Luminous",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2b3b295c-9d16-4a5a-9793-d090198169bd/width=640/2b3b295c-9d16-4a5a-9793-d090198169bd.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2b3b295c-9d16-4a5a-9793-d090198169bd/original=true/2b3b295c-9d16-4a5a-9793-d090198169bd.jpeg",
+   "width": 1280,
+   "height": 1888,
+   "prompt": "A whimsical retro-futuristic gouache illustration of an astronaut on a small apartment balcony suspended high above Earth, calmly hanging laundry in space. The scene is charming, reduced and slightly absurd, combining everyday domestic life with the vastness of the cosmos. The astronaut stands on a narrow old-fashioned balcony with a simple metal railing, carefully pinning a single white T-shirt to a clothesline with bulky gloved hands. Nearby hang only a pair of socks and a small red-striped towel, keeping the composition clear and minimal. Along the balcony railing sit several terracotta flower boxes filled with lush red geraniums and fresh green leaves, adding warmth and homeliness. A simple green watering can rests on the balcony floor near the flowers. Behind the astronaut is a modest apartment doorway and a few subtle domestic details. Beneath the balcony, the curved Earth glows in deep blue, turquoise and white, with swirling cloud formations and a luminous horizon. The surrounding space is mostly dark and calm, dotted with only a few tiny stars. The style is retro-futuristic gouache illustration with matte colors, soft painterly textures, clean shapes, subtle vintage storybook charm, balanced composition, warm humor, poetic stillness, and a beautifully understated whimsical atmosphere, award winning, a breathtaking masterpiece",
+   "settings": "840×1264",
+   "modelHint": "Krea 2 Sick_Ollie_-_Krea2.safetensors",
+   "modelLabel": "Krea 2 · Sick_Ollie_-_Krea2.safetensors",
+   "baseModel": "Krea 2",
+   "likes": 1156,
+   "createdAt": "2026-12-13T17:16:23.399Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "A whimsical retro-futuristic gouache illustration of an astronaut on a small apartment balcony suspended high above Earth,",
+     "style"
+    ],
+    [
+     "calmly hanging laundry in space.",
+     "subject"
+    ],
+    [
+     "The scene is charming,",
+     "subject"
+    ],
+    [
+     "reduced and slightly absurd,",
+     "subject"
+    ],
+    [
+     "combining everyday domestic life with the vastness of the cosmos.",
+     "subject"
+    ],
+    [
+     "The astronaut stands on a narrow old-fashioned balcony with a simple metal railing,",
+     "subject"
+    ],
+    [
+     "carefully pinning a single white T-shirt to a clothesline with bulky gloved hands.",
+     "subject"
+    ],
+    [
+     "Nearby hang only a pair of socks and a small red-striped towel,",
+     "subject"
+    ],
+    [
+     "keeping the composition clear and minimal.",
+     "format"
+    ],
+    [
+     "Along the balcony railing sit several terracotta flower boxes filled with lush red geraniums and fresh green leaves,",
+     "subject"
+    ],
+    [
+     "adding warmth and homeliness.",
+     "subject"
+    ],
+    [
+     "A simple green watering can rests on the balcony floor near the flowers.",
+     "subject"
+    ],
+    [
+     "Behind the astronaut is a modest apartment doorway and a few subtle domestic details.",
+     "subject"
+    ],
+    [
+     "Beneath the balcony,",
+     "subject"
+    ],
+    [
+     "the curved Earth glows in deep blue,",
+     "subject"
+    ],
+    [
+     "turquoise and white,",
+     "other"
+    ],
+    [
+     "with swirling cloud formations and a luminous horizon.",
+     "subject"
+    ],
+    [
+     "The surrounding space is mostly dark and calm,",
+     "mood"
+    ],
+    [
+     "dotted with only a few tiny stars.",
+     "subject"
+    ],
+    [
+     "The style is retro-futuristic gouache illustration with matte colors,",
+     "style"
+    ],
+    [
+     "soft painterly textures, clean shapes,",
+     "subject"
+    ],
+    [
+     "subtle vintage storybook charm,",
+     "style"
+    ],
+    [
+     "balanced composition,",
+     "format"
+    ],
+    [
+     "warm humor,",
+     "mood"
+    ],
+    [
+     "poetic stillness,",
+     "other"
+    ],
+    [
+     "and a beautifully understated whimsical atmosphere,",
+     "mood"
+    ],
+    [
+     "award winning,",
+     "other"
+    ],
+    [
+     "a breathtaking masterpiece",
+     "style"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152031209",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152031209",
+   "author": "sami9495201",
+   "authorUrl": "https://civitai.com/user/sami9495201",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/65d31dca-6e75-4dea-847c-4ab4fbdcdd35/width=640/65d31dca-6e75-4dea-847c-4ab4fbdcdd35.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/65d31dca-6e75-4dea-847c-4ab4fbdcdd35/original=true/65d31dca-6e75-4dea-847c-4ab4fbdcdd35.jpeg",
+   "width": 1024,
+   "height": 1600,
+   "prompt": "Cute cartoon crayon doodle style illustration. Side view of a wooden kitchen table edge. a small white ceramic mug is pushing a chubby gray cat toward the edge of the table with it's stick figure arms. On the floor below to the right of the table, a pale blue slightly chipped teacup lies on its side with X shaped eyes and a frown, stars cricling above its head in a pool of tea. The white mug stands on the table to the left of the cat, with an angry face. Sweat drops fly off the muge. the cat sits upright, completely unbothered, with unimpressed eyes.",
+   "settings": "Steps 9 · CFG 1 · Euler a · 1024×1600",
+   "modelHint": " krea2_turbo_bf16_quant",
+   "modelLabel": "krea2_turbo_bf16_quant",
+   "baseModel": null,
+   "likes": 1117,
+   "createdAt": "2026-12-14T22:08:20.193Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Portrait",
+   "segments": [
+    [
+     "Cute cartoon crayon doodle style illustration.",
+     "style"
+    ],
+    [
+     "Side view of a wooden kitchen table edge.",
+     "subject"
+    ],
+    [
+     "a small white ceramic mug is pushing a chubby gray cat toward the edge of the table with it's stick figure arms.",
+     "subject"
+    ],
+    [
+     "On the floor below to the right of the table,",
+     "subject"
+    ],
+    [
+     "a pale blue slightly chipped teacup lies on its side with X shaped eyes and a frown,",
+     "subject"
+    ],
+    [
+     "stars cricling above its head in a pool of tea.",
+     "subject"
+    ],
+    [
+     "The white mug stands on the table to the left of the cat,",
+     "subject"
+    ],
+    [
+     "with an angry face.",
+     "other"
+    ],
+    [
+     "Sweat drops fly off the muge.",
+     "subject"
+    ],
+    [
+     "the cat sits upright,",
+     "other"
+    ],
+    [
+     "completely unbothered,",
+     "other"
+    ],
+    [
+     "with unimpressed eyes.",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152216876",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152216876",
+   "author": "space_takeiteasy",
+   "authorUrl": "https://civitai.com/user/space_takeiteasy",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38a33acc-4f5a-4a43-bc6f-f906b60ff7f7/width=640/38a33acc-4f5a-4a43-bc6f-f906b60ff7f7.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38a33acc-4f5a-4a43-bc6f-f906b60ff7f7/original=true/38a33acc-4f5a-4a43-bc6f-f906b60ff7f7.jpeg",
+   "width": 1024,
+   "height": 1536,
+   "prompt": "@NJSW33T, Kani2reR, The painting style is highly textured, with thick, brush-like strokes and a rough, gritty quality. high-contrast, surreal glitch-art anime character plate depicts a pointed-eared, long-haired figure rendered in saturated electric royal-blue and pitch-black ink against a stark vertical zig-zag wave pattern with chromatic red-and-cyan RGB edge fringing and a solid royal-blue lower foreground. Sharp digital ink linework, crisp flat color fills, and optical op-art wave distortion create an intense, disorienting palette of electric royal blue, pitch-black, stark white, crimson-red, and cyan. Positioned slightly to the right with a cool, half-lidded gaze and subtle frown, the figure has pointed animal-like ears, a small top hair loop/bow, and long, jagged, layered hair sweeping dramatically outward toward the lower left. Wearing a layered dark coat/jacket with a cravat or neck tie, a small fox/emblem motif near the collar, and slender hanging chains accented with small rings and diamond pendants along the front/hip. Dense vertical zig-zagging waves fill the upper and left background with crisp black-and-white stripes offset by bright red and cyan chromatic aberration along the edges, giving way to a flat electric-blue base across the bottom.",
+   "settings": "Steps 15 · Euler a · 1024×1536",
+   "modelHint": "Krea 2 Turbo ",
+   "modelLabel": "Krea 2 Turbo",
+   "baseModel": "Krea 2 Turbo",
+   "likes": 1021,
+   "createdAt": "2026-12-15T03:30:00.000Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "@NJSW33T, Kani2reR,",
+     "subject"
+    ],
+    [
+     "The painting style is highly textured,",
+     "style"
+    ],
+    [
+     "with thick,",
+     "subject"
+    ],
+    [
+     "brush-like strokes and a rough,",
+     "subject"
+    ],
+    [
+     "gritty quality.",
+     "subject"
+    ],
+    [
+     "high-contrast,",
+     "subject"
+    ],
+    [
+     "surreal glitch-art anime character plate depicts a pointed-eared,",
+     "style"
+    ],
+    [
+     "long-haired figure rendered in saturated electric royal-blue and pitch-black ink against a stark vertical zig-zag wave pattern with chromatic red-and-cyan RGB edge fringing and a solid royal-blue lower foreground.",
+     "subject"
+    ],
+    [
+     "Sharp digital ink linework,",
+     "style"
+    ],
+    [
+     "crisp flat color fills,",
+     "mood"
+    ],
+    [
+     "and optical op-art wave distortion create an intense,",
+     "style"
+    ],
+    [
+     "disorienting palette of electric royal blue,",
+     "mood"
+    ],
+    [
+     "pitch-black, stark white, crimson-red, and cyan.",
+     "subject"
+    ],
+    [
+     "Positioned slightly to the right with a cool,",
+     "mood"
+    ],
+    [
+     "half-lidded gaze and subtle frown,",
+     "subject"
+    ],
+    [
+     "the figure has pointed animal-like ears,",
+     "subject"
+    ],
+    [
+     "a small top hair loop/bow, and long, jagged,",
+     "subject"
+    ],
+    [
+     "layered hair sweeping dramatically outward toward the lower left.",
+     "subject"
+    ],
+    [
+     "Wearing a layered dark coat/jacket with a cravat or neck tie,",
+     "subject"
+    ],
+    [
+     "a small fox/emblem motif near the collar,",
+     "subject"
+    ],
+    [
+     "and slender hanging chains accented with small rings and diamond pendants along the front/hip.",
+     "subject"
+    ],
+    [
+     "Dense vertical zig-zagging waves fill the upper and left background with crisp black-and-white stripes offset by bright red and cyan chromatic aberration along the edges,",
+     "format"
+    ],
+    [
+     "giving way to a flat electric-blue base across the bottom.",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152248889",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152248889",
+   "author": "FreijaFoxy",
+   "authorUrl": "https://civitai.com/user/FreijaFoxy",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/476904bc-d784-48fb-a652-33bdf574b742/width=640/476904bc-d784-48fb-a652-33bdf574b742.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/476904bc-d784-48fb-a652-33bdf574b742/original=true/476904bc-d784-48fb-a652-33bdf574b742.jpeg",
+   "width": 1256,
+   "height": 1672,
+   "prompt": "Vexalica style, vibrant and surreal illustration of colorful snakes twirling in dynamic motion, each adorned with iridescent rainbow scales that shimmer under soft ambient light, featuring feathered cobras with elaborate plumage along their backs and strikingly bright, luminous eyes that glow with vivid hues, rendered in a detailed fantasy art style with rich textures and fluid lines, set against a softly blurred background to emphasize the serpentine forms’ movement and opulent coloration. <lora:Krea_2_Kayot's_riot-of-colors-krea-2-base-epoch-15:1.5> <lora:Krea_SFW_ fedor_bypass:1.0>",
+   "settings": "Steps 12 · CFG 1 · Euler · 1256×1672",
+   "modelHint": "Krea 2 Turbo krea2Turbo_fp8_v10.safetensors",
+   "modelLabel": "Krea 2 Turbo · krea2Turbo_fp8_v10.safetensors",
+   "baseModel": "Krea 2 Turbo",
+   "likes": 1009,
+   "createdAt": "2026-12-15T05:07:50.654Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "Vexalica style,",
+     "style"
+    ],
+    [
+     "vibrant and surreal illustration of colorful snakes twirling in dynamic motion,",
+     "style"
+    ],
+    [
+     "each adorned with iridescent rainbow scales that shimmer under soft ambient light,",
+     "light"
+    ],
+    [
+     "featuring feathered cobras with elaborate plumage along their backs and strikingly bright,",
+     "subject"
+    ],
+    [
+     "luminous eyes that glow with vivid hues,",
+     "light"
+    ],
+    [
+     "rendered in a detailed fantasy art style with rich textures and fluid lines,",
+     "style"
+    ],
+    [
+     "set against a softly blurred background to emphasize the serpentine forms’ movement and opulent coloration.",
+     "subject"
+    ],
+    [
+     "<lora:Krea_2_Kayot's_riot-of-colors-krea-2-base-epoch-15:1.5> <lora:Krea_SFW_ fedor_bypass:1.0>",
+     "mood"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152324493",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152324493",
+   "author": "tehalex86",
+   "authorUrl": "https://civitai.com/user/tehalex86",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38546ef9-1178-4699-9b6f-c615314cb01b/width=640/38546ef9-1178-4699-9b6f-c615314cb01b.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/38546ef9-1178-4699-9b6f-c615314cb01b/original=true/38546ef9-1178-4699-9b6f-c615314cb01b.jpeg",
+   "width": 1648,
+   "height": 2944,
+   "prompt": "An intimate photorealistic close up portrait of a beautiful adult woman in her mid twenties with a short raven black bob, softly textured blunt bangs, delicate freckles, warm brown eyes and a subtle silver nose piercing, her slightly parted lips and relaxed gaze conveying effortless confidence and quiet sensuality, asymmetrical framing with her face positioned toward the right edge of the composition, warm afternoon sunlight filtering through foliage and casting organic patterns of light and shadow across her skin, subtle burnt purple eyeshadow, natural coral lips and delicate silver earrings, realistic skin pores and fine individual hair strands, muted forest green background dissolving into soft atmospheric bokeh, beautifully imperfect analog photography aesthetic, subtle 35mm film grain, gentle optical halation and slightly softened highlights, intimate 85mm portrait lens, shallow depth of field and a subtle 8 degree Dutch tilt, carefully balanced palette of dark olive green, warm amber, muted terracotta and natural skin tones, cinematic chiaroscuro, nostalgic summer atmosphere, understated sensuality and authentic photographic realism",
+   "settings": "1648×2944",
+   "modelHint": " Midjourney",
+   "modelLabel": "Midjourney",
+   "baseModel": null,
+   "likes": 446,
+   "createdAt": "2026-12-16T01:23:00.000Z",
+   "model": "midjourney",
+   "modelName": "Midjourney",
+   "subject": "Landscape",
+   "segments": [
+    [
+     "An intimate photorealistic close up portrait of a beautiful adult woman in her mid twenties with a short raven black bob,",
+     "subject"
+    ],
+    [
+     "softly textured blunt bangs,",
+     "subject"
+    ],
+    [
+     "delicate freckles,",
+     "subject"
+    ],
+    [
+     "warm brown eyes and a subtle silver nose piercing,",
+     "mood"
+    ],
+    [
+     "her slightly parted lips and relaxed gaze conveying effortless confidence and quiet sensuality,",
+     "subject"
+    ],
+    [
+     "asymmetrical framing with her face positioned toward the right edge of the composition,",
+     "camera"
+    ],
+    [
+     "warm afternoon sunlight filtering through foliage and casting organic patterns of light and shadow across her skin,",
+     "light"
+    ],
+    [
+     "subtle burnt purple eyeshadow,",
+     "subject"
+    ],
+    [
+     "natural coral lips and delicate silver earrings,",
+     "subject"
+    ],
+    [
+     "realistic skin pores and fine individual hair strands,",
+     "style"
+    ],
+    [
+     "muted forest green background dissolving into soft atmospheric bokeh,",
+     "mood"
+    ],
+    [
+     "beautifully imperfect analog photography aesthetic,",
+     "style"
+    ],
+    [
+     "subtle 35mm film grain,",
+     "camera"
+    ],
+    [
+     "gentle optical halation and slightly softened highlights,",
+     "subject"
+    ],
+    [
+     "intimate 85mm portrait lens,",
+     "camera"
+    ],
+    [
+     "shallow depth of field and a subtle 8 degree Dutch tilt,",
+     "camera"
+    ],
+    [
+     "carefully balanced palette of dark olive green, warm amber,",
+     "mood"
+    ],
+    [
+     "muted terracotta and natural skin tones,",
+     "mood"
+    ],
+    [
+     "cinematic chiaroscuro,",
+     "light"
+    ],
+    [
+     "nostalgic summer atmosphere,",
+     "mood"
+    ],
+    [
+     "understated sensuality and authentic photographic realism",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152367880",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152367880",
+   "author": "Trophym",
+   "authorUrl": "https://civitai.com/user/Trophym",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/26055f17-a070-49d3-9c07-4648c3adb1b8/width=640/26055f17-a070-49d3-9c07-4648c3adb1b8.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/26055f17-a070-49d3-9c07-4648c3adb1b8/original=true/26055f17-a070-49d3-9c07-4648c3adb1b8.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "Full-body dark fantasy character concept art, grimdark illustration with humor, Frank Frazetta and Boris Vallejo style. A chubby, clumsy dragon with short wings and big eyes, He smokes a pipe and exhales smoke.. It sits on a rock, looking sheepishly at the viewer. Complex lighting: warm orange glow from a tiny spark at its mouth illuminating its face, cold blue moonlight from above creating a sharp rim light along its wings, thick smoke catching the light, harsh shadows on the rock, deep black voids. Extreme chiaroscuro, high contrast, painterly brushstrokes, hyper-detailed scale, wing, and skin textures, sharp specular highlights, sheepish and comedic atmosphere, full figure visible from head to toe, no text, no watermark Detailed pencil and ink shading, cross-hatching, smooth gradients, high contrast, pale gray tones against a stark white background, skeletal anatomy, dark fantasy creature design, concept art style, dramatic lighting, highly detailed, no text, no watermark, no signature.",
+   "settings": "Steps 4 · CFG 1 · er_sde · 832×1216",
+   "modelHint": "MOSS Image ",
+   "modelLabel": "MOSS Image",
+   "baseModel": "MOSS Image",
+   "likes": 386,
+   "createdAt": "2026-12-16T07:40:58.151Z",
+   "model": "moss-image",
+   "modelName": "MOSS Image",
+   "subject": "Character",
+   "segments": [
+    [
+     "Full-body dark fantasy character concept art,",
+     "style"
+    ],
+    [
+     "grimdark illustration with humor,",
+     "style"
+    ],
+    [
+     "Frank Frazetta and Boris Vallejo style.",
+     "style"
+    ],
+    [
+     "A chubby,",
+     "subject"
+    ],
+    [
+     "clumsy dragon with short wings and big eyes,",
+     "subject"
+    ],
+    [
+     "He smokes a pipe and exhales smoke..",
+     "subject"
+    ],
+    [
+     "It sits on a rock,",
+     "subject"
+    ],
+    [
+     "looking sheepishly at the viewer.",
+     "subject"
+    ],
+    [
+     "Complex lighting:",
+     "light"
+    ],
+    [
+     "warm orange glow from a tiny spark at its mouth illuminating its face,",
+     "light"
+    ],
+    [
+     "cold blue moonlight from above creating a sharp rim light along its wings,",
+     "light"
+    ],
+    [
+     "thick smoke catching the light,",
+     "light"
+    ],
+    [
+     "harsh shadows on the rock,",
+     "light"
+    ],
+    [
+     "deep black voids.",
+     "subject"
+    ],
+    [
+     "Extreme chiaroscuro,",
+     "light"
+    ],
+    [
+     "high contrast,",
+     "subject"
+    ],
+    [
+     "painterly brushstrokes,",
+     "subject"
+    ],
+    [
+     "hyper-detailed scale, wing,",
+     "other"
+    ],
+    [
+     "and skin textures,",
+     "other"
+    ],
+    [
+     "sharp specular highlights,",
+     "format"
+    ],
+    [
+     "sheepish and comedic atmosphere,",
+     "mood"
+    ],
+    [
+     "full figure visible from head to toe,",
+     "subject"
+    ],
+    [
+     "no text,",
+     "format"
+    ],
+    [
+     "no watermark Detailed pencil and ink shading,",
+     "style"
+    ],
+    [
+     "cross-hatching,",
+     "other"
+    ],
+    [
+     "smooth gradients,",
+     "other"
+    ],
+    [
+     "high contrast,",
+     "other"
+    ],
+    [
+     "pale gray tones against a stark white background,",
+     "format"
+    ],
+    [
+     "skeletal anatomy,",
+     "other"
+    ],
+    [
+     "dark fantasy creature design,",
+     "other"
+    ],
+    [
+     "concept art style,",
+     "style"
+    ],
+    [
+     "dramatic lighting,",
+     "light"
+    ],
+    [
+     "highly detailed, no text,",
+     "format"
+    ],
+    [
+     "no watermark, no signature.",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152474432",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152474432",
+   "author": "Eva4321",
+   "authorUrl": "https://civitai.com/user/Eva4321",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/00ad5628-6bdf-4742-a70b-30dcfa3b8b98/width=640/00ad5628-6bdf-4742-a70b-30dcfa3b8b98.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/00ad5628-6bdf-4742-a70b-30dcfa3b8b98/original=true/00ad5628-6bdf-4742-a70b-30dcfa3b8b98.jpeg",
+   "width": 1024,
+   "height": 1536,
+   "prompt": "Create me a funny comic featuring cute and fluffy penguin in a hawaiian shirt and sunglasses holding two snow cones. One snow cone is yellow and the other snow cone is brown. He has a disgusted look on his face as he looks at the yellow snow cone. He says \"This doesn't taste like LEMON at all! I hope CHOCOLATE is better.\" This is set in a snowy winter field",
+   "settings": "1024×1536",
+   "modelHint": "OpenAI ",
+   "modelLabel": "OpenAI",
+   "baseModel": "OpenAI",
+   "likes": 102,
+   "createdAt": "2026-12-18T01:45:00.000Z",
+   "model": "gpt-image",
+   "modelName": "GPT Image",
+   "subject": "Portrait",
+   "segments": [
+    [
+     "Create me a funny comic featuring cute and fluffy penguin in a hawaiian shirt and sunglasses holding two snow cones.",
+     "subject"
+    ],
+    [
+     "One snow cone is yellow and the other snow cone is brown.",
+     "subject"
+    ],
+    [
+     "He has a disgusted look on his face as he looks at the yellow snow cone.",
+     "subject"
+    ],
+    [
+     "He says \"This doesn't taste like LEMON at all!",
+     "subject"
+    ],
+    [
+     "I hope CHOCOLATE is better.\" This is set in a snowy winter field",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152650054",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152650054",
+   "author": "sg5e",
+   "authorUrl": "https://civitai.com/user/sg5e",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/01747495-0f25-4220-bc37-8affa35a8c11/width=640/01747495-0f25-4220-bc37-8affa35a8c11.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/01747495-0f25-4220-bc37-8affa35a8c11/original=true/01747495-0f25-4220-bc37-8affa35a8c11.jpeg",
+   "width": 1536,
+   "height": 2040,
+   "prompt": "masterpiece,best quality,newest,solo,1girl,\n<lora:toudou_kasumi_ilxl_v1.0:0.8>,t_kasumi,ponytail,black hair,red headband,brown eyes,\nk_clothes,white gi,kote,red sash,blue hakama skirt,\n<lora:Fixhands_anime_bdsqlsz_V1:1>,white_background,simple_background,fighting_stance,fighting,looking_at_viewer,cowboy_shot,front view,reaching towards viewer,",
+   "negative": "head_out_of_frame,(bad fingers,bad hands,missing fingers,),NEGATIVE_HANDS,\nbad quality,worst quality,worst detail,sketch,censor,(extra digit:1.1),(interlocked fingers, badly drawn hands and fingers, anatomically incorrect hands),bad hands,(multiple girls:1.2),poorly drawn feet,username,(double navel:1.2),",
+   "settings": "Steps 30 · CFG 7 · Euler a · 1024×1360",
+   "modelHint": "SDXL 1.0 waiNSFWIllustrious_v140",
+   "modelLabel": "SDXL 1.0 · waiNSFWIllustrious_v140",
+   "baseModel": "SDXL 1.0",
+   "likes": 44,
+   "createdAt": "2026-12-19T01:06:30.793Z",
+   "model": "sdxl",
+   "modelName": "Stable Diffusion / SDXL",
+   "subject": "Other",
+   "segments": [
+    [
+     "masterpiece,best quality,newest,solo,1girl,",
+     "style"
+    ],
+    [
+     "<lora:toudou_kasumi_ilxl_v1.0:0.8>,t_kasumi,ponytail,black hair,red headband,brown eyes,",
+     "subject"
+    ],
+    [
+     "k_clothes,white gi,kote,red sash,blue hakama skirt,",
+     "subject"
+    ],
+    [
+     "<lora:Fixhands_anime_bdsqlsz_V1:1>,white_background,simple_background,fighting_stance,fighting,looking_at_viewer,cowboy_shot,front view,reaching towards viewer,",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152397018",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152397018",
+   "author": "Alavatar",
+   "authorUrl": "https://civitai.com/user/Alavatar",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f672aa93-4bd4-4624-b2fa-d8d9a382d203/width=640/f672aa93-4bd4-4624-b2fa-d8d9a382d203.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f672aa93-4bd4-4624-b2fa-d8d9a382d203/original=true/f672aa93-4bd4-4624-b2fa-d8d9a382d203.jpeg",
+   "width": 2048,
+   "height": 2048,
+   "prompt": "Take an images as the base for the character. It's an Alavatar, an anthropomorphic dragon with orange wings. He has grey skin, white long hanging eyebrows, short ponytail, beard. His eye has black sclera, white irises and slit black pupils. He wears a sleeveless coat and jeans.\n\nBack view. Alavatar looks into the distance in sad melancholy. Sitting on the edge of a sheer cliff. Local text, white font with a black border: DID NOT POST DRAGONS FOR 3 DAYS.",
+   "settings": "2048×2048",
+   "modelHint": "Nano Banana ",
+   "modelLabel": "Nano Banana",
+   "baseModel": "Nano Banana",
+   "likes": 24,
+   "createdAt": "2026-12-16T15:23:21.571Z",
+   "model": "nano-banana",
+   "modelName": "Nano Banana (Gemini Image)",
+   "subject": "Poster & type",
+   "segments": [
+    [
+     "Take an images as the base for the character.",
+     "subject"
+    ],
+    [
+     "It's an Alavatar,",
+     "subject"
+    ],
+    [
+     "an anthropomorphic dragon with orange wings.",
+     "subject"
+    ],
+    [
+     "He has grey skin,",
+     "subject"
+    ],
+    [
+     "white long hanging eyebrows,",
+     "subject"
+    ],
+    [
+     "short ponytail, beard.",
+     "subject"
+    ],
+    [
+     "His eye has black sclera,",
+     "subject"
+    ],
+    [
+     "white irises and slit black pupils.",
+     "subject"
+    ],
+    [
+     "He wears a sleeveless coat and jeans. Back view.",
+     "subject"
+    ],
+    [
+     "Alavatar looks into the distance in sad melancholy.",
+     "mood"
+    ],
+    [
+     "Sitting on the edge of a sheer cliff. Local text,",
+     "subject"
+    ],
+    [
+     "white font with a black border:",
+     "subject"
+    ],
+    [
+     "DID NOT POST DRAGONS FOR 3 DAYS.",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152630013",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152630013",
+   "author": "homeschoolershangout735",
+   "authorUrl": "https://civitai.com/user/homeschoolershangout735",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/11aa810c-6d13-4e3c-b3c8-20368147f6ab/width=640/11aa810c-6d13-4e3c-b3c8-20368147f6ab.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/11aa810c-6d13-4e3c-b3c8-20368147f6ab/original=true/11aa810c-6d13-4e3c-b3c8-20368147f6ab.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "score_9, score_8_up, score_7_up, score_6_up,   <lora:l4undrym4tXLP:0.6> buzz sign, scenery, indoors, fox holding a buzz sign, buzz begging sign, buzz sign says \"i need buz please,\" buzz begging,",
+   "negative": "watermark, signature, artist name, muscular, monochrome, 3d, line art,",
+   "settings": "Steps 20 · CFG 7 · Euler a · 832×1216",
+   "modelHint": "SDXL 1.0 ",
+   "modelLabel": "SDXL 1.0",
+   "baseModel": "SDXL 1.0",
+   "likes": 21,
+   "createdAt": "2026-12-18T21:01:36.418Z",
+   "model": "sdxl",
+   "modelName": "Stable Diffusion / SDXL",
+   "subject": "Other",
+   "segments": [
+    [
+     "score_9, score_8_up, score_7_up, score_6_up,",
+     "style"
+    ],
+    [
+     "<lora:l4undrym4tXLP:0.6> buzz sign, scenery, indoors,",
+     "subject"
+    ],
+    [
+     "fox holding a buzz sign,",
+     "subject"
+    ],
+    [
+     "buzz begging sign,",
+     "other"
+    ],
+    [
+     "buzz sign says \"i need buz please,\" buzz begging,",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152557189",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152557189",
+   "author": "qinlanglaile",
+   "authorUrl": "https://civitai.com/user/qinlanglaile",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/86c43233-0a11-4675-b923-96eb283c869d/width=640/86c43233-0a11-4675-b923-96eb283c869d.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/86c43233-0a11-4675-b923-96eb283c869d/original=true/86c43233-0a11-4675-b923-96eb283c869d.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "masterpiece, best quality, anime illustration, a cute cheerful girl in a green sweater holding a large white sign, the sign says \"BUZZ PLS\" in huge bold green capital letters, clearly readable text, smiling and waving, cozy winter lantern festival street, warm glowing paper lanterns, falling snow, storybook illustration, wholesome, safe for work",
+   "settings": "Steps 4 · CFG 1 · euler · 832×1216",
+   "modelHint": "Flux.1 D ",
+   "modelLabel": "Flux.1 D",
+   "baseModel": "Flux.1 D",
+   "likes": 17,
+   "createdAt": "2026-12-18T02:26:59.411Z",
+   "model": "flux",
+   "modelName": "FLUX",
+   "subject": "Portrait",
+   "segments": [
+    [
+     "masterpiece, best quality,",
+     "style"
+    ],
+    [
+     "anime illustration,",
+     "style"
+    ],
+    [
+     "a cute cheerful girl in a green sweater holding a large white sign,",
+     "subject"
+    ],
+    [
+     "the sign says \"BUZZ PLS\" in huge bold green capital letters,",
+     "subject"
+    ],
+    [
+     "clearly readable text,",
+     "subject"
+    ],
+    [
+     "smiling and waving,",
+     "subject"
+    ],
+    [
+     "cozy winter lantern festival street,",
+     "mood"
+    ],
+    [
+     "warm glowing paper lanterns,",
+     "light"
+    ],
+    [
+     "falling snow,",
+     "other"
+    ],
+    [
+     "storybook illustration,",
+     "style"
+    ],
+    [
+     "wholesome, safe for work",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152620825",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152620825",
+   "author": "Gartyl",
+   "authorUrl": "https://civitai.com/user/Gartyl",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/790ba394-f0ee-433c-943c-44372789a420/width=640/790ba394-f0ee-433c-943c-44372789a420.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/790ba394-f0ee-433c-943c-44372789a420/original=true/790ba394-f0ee-433c-943c-44372789a420.jpeg",
+   "width": 896,
+   "height": 1152,
+   "prompt": "In a world where the sun is made of honeycomb metal, BUZZ emerges as a majestic dragonfly that soars through an underwater metropolis lit by translucent jellyfish luminescence. The letters 'BUZZ' are crafted from shimmering golden scales and cascading silver wings intricately etched into the surface of crystal-clear water, while a soft glow fills them with an ethereal radiance that matches their environment.",
+   "settings": "Steps 20 · CFG 1 · Euler · 896×1152",
+   "modelHint": "Flux.1 D fluxNSFWUNLOCKED_v3Q80",
+   "modelLabel": "Flux.1 D · fluxNSFWUNLOCKED_v3Q80",
+   "baseModel": "Flux.1 D",
+   "likes": 17,
+   "createdAt": "2026-12-18T18:26:45.238Z",
+   "model": "flux",
+   "modelName": "FLUX",
+   "subject": "Other",
+   "segments": [
+    [
+     "In a world where the sun is made of honeycomb metal,",
+     "subject"
+    ],
+    [
+     "BUZZ emerges as a majestic dragonfly that soars through an underwater metropolis lit by translucent jellyfish luminescence.",
+     "subject"
+    ],
+    [
+     "The letters 'BUZZ' are crafted from shimmering golden scales and cascading silver wings intricately etched into the surface of crystal-clear water,",
+     "subject"
+    ],
+    [
+     "while a soft glow fills them with an ethereal radiance that matches their environment.",
+     "light"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152693001",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152693001",
+   "author": "dunttaco",
+   "authorUrl": "https://civitai.com/user/dunttaco",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/876ff539-7c59-42f0-a8e6-e22b25459dce/width=640/876ff539-7c59-42f0-a8e6-e22b25459dce.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/876ff539-7c59-42f0-a8e6-e22b25459dce/original=true/876ff539-7c59-42f0-a8e6-e22b25459dce.jpeg",
+   "width": 1024,
+   "height": 1024,
+   "prompt": "an abstract amorphous form with no fixed shape, swirling and shifting mass, organic flowing silhouette, intricate detailed texture covering its entire surface, dramatic lighting, contrasting background, highly detailed, cinematic composition, masterpiece",
+   "negative": "blurry, low detail, low quality, deformed, distorted, flat lighting, dull colors, washed out, plain background, cartoon, sketch, watermark, text, signature, extra limbs, disfigured, bad anatomy",
+   "settings": "Steps 30 · CFG 7 · Euler a · 1024×1024",
+   "modelHint": "SDXL 1.0 ",
+   "modelLabel": "SDXL 1.0",
+   "baseModel": "SDXL 1.0",
+   "likes": 17,
+   "createdAt": "2026-12-19T12:33:27.857Z",
+   "model": "sdxl",
+   "modelName": "Stable Diffusion / SDXL",
+   "subject": "Other",
+   "segments": [
+    [
+     "an abstract amorphous form with no fixed shape,",
+     "subject"
+    ],
+    [
+     "swirling and shifting mass,",
+     "subject"
+    ],
+    [
+     "organic flowing silhouette,",
+     "subject"
+    ],
+    [
+     "intricate detailed texture covering its entire surface,",
+     "format"
+    ],
+    [
+     "dramatic lighting,",
+     "light"
+    ],
+    [
+     "contrasting background,",
+     "format"
+    ],
+    [
+     "highly detailed,",
+     "format"
+    ],
+    [
+     "cinematic composition,",
+     "format"
+    ],
+    [
+     "masterpiece",
+     "style"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152640518",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152640518",
+   "author": "schmede",
+   "authorUrl": "https://civitai.com/user/schmede",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5eeeef43-ccae-4400-96a8-1106dfea2ca9/width=640/5eeeef43-ccae-4400-96a8-1106dfea2ca9.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5eeeef43-ccae-4400-96a8-1106dfea2ca9/original=true/5eeeef43-ccae-4400-96a8-1106dfea2ca9.jpeg",
+   "width": 2560,
+   "height": 1440,
+   "prompt": "Whimsical lifestyle product photo of the three Slytherin needle-felted plush dolls (from their sheets, each with the stitched eyelash flick) lounging on an emerald velvet armchair by a fireplace in the underground common room, a lake window behind with a giant squid tentacle drifting past, tiny tea set and knitted blanket. 50mm. No text.",
+   "settings": "2560×1440",
+   "modelHint": "Seedream ",
+   "modelLabel": "Seedream",
+   "baseModel": "Seedream",
+   "likes": 16,
+   "createdAt": "2026-12-18T23:22:24.559Z",
+   "model": "seedream",
+   "modelName": "Seedream",
+   "subject": "Product",
+   "segments": [
+    [
+     "Whimsical lifestyle product photo of the three Slytherin needle-felted plush dolls (from their sheets,",
+     "mood"
+    ],
+    [
+     "each with the stitched eyelash flick) lounging on an emerald velvet armchair by a fireplace in the underground common room,",
+     "subject"
+    ],
+    [
+     "a lake window behind with a giant squid tentacle drifting past,",
+     "subject"
+    ],
+    [
+     "tiny tea set and knitted blanket.",
+     "subject"
+    ],
+    [
+     "50mm.",
+     "camera"
+    ],
+    [
+     "No text.",
+     "format"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152077779",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152077779",
+   "author": "33anna33",
+   "authorUrl": "https://civitai.com/user/33anna33",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/525ee128-ee49-4993-9433-42da3a235d55/width=640/525ee128-ee49-4993-9433-42da3a235d55.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/525ee128-ee49-4993-9433-42da3a235d55/original=true/525ee128-ee49-4993-9433-42da3a235d55.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "cf_style, upper body portrait, 1girl, solo, St. Lucia wreath crown with small lit white candles on top of her head, holding one glowing candle, glossy black carbon fiber weave armor and dress with golden veins, metallic gold cracks, reflective glossy highlights, snow on shoulders, open snowy hill at night, clear deep blue night sky above filled with long golden streaking meteors and shooting stars, dramatic warm candlelight, cold blue lighting, intricate texture, masterpiece, best quality",
+   "negative": "forest, trees, indoor, worst quality, low quality, blurry, bokeh, full body, distant, plain fabric, smooth cloth, deformed hands, extra fingers, bad anatomy, watermark, text",
+   "settings": "Steps 30 · CFG 7 · DPM++ 2M Karras · 832×1216",
+   "modelHint": "SDXL 1.0 ",
+   "modelLabel": "SDXL 1.0",
+   "baseModel": "SDXL 1.0",
+   "likes": 16,
+   "createdAt": "2026-12-13T13:58:42.466Z",
+   "model": "sdxl",
+   "modelName": "Stable Diffusion / SDXL",
+   "subject": "Landscape",
+   "segments": [
+    [
+     "cf_style,",
+     "subject"
+    ],
+    [
+     "upper body portrait, 1girl, solo, St.",
+     "subject"
+    ],
+    [
+     "Lucia wreath crown with small lit white candles on top of her head,",
+     "light"
+    ],
+    [
+     "holding one glowing candle,",
+     "light"
+    ],
+    [
+     "glossy black carbon fiber weave armor and dress with golden veins,",
+     "subject"
+    ],
+    [
+     "metallic gold cracks,",
+     "subject"
+    ],
+    [
+     "reflective glossy highlights,",
+     "subject"
+    ],
+    [
+     "snow on shoulders,",
+     "other"
+    ],
+    [
+     "open snowy hill at night,",
+     "light"
+    ],
+    [
+     "clear deep blue night sky above filled with long golden streaking meteors and shooting stars,",
+     "subject"
+    ],
+    [
+     "dramatic warm candlelight,",
+     "mood"
+    ],
+    [
+     "cold blue lighting,",
+     "light"
+    ],
+    [
+     "intricate texture,",
+     "format"
+    ],
+    [
+     "masterpiece, best quality",
+     "style"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152706681",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152706681",
+   "author": "gray_with_a_pearl_earring",
+   "authorUrl": "https://civitai.com/user/gray_with_a_pearl_earring",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/900a9df2-0c71-426d-b380-a3078a5ee341/width=640/900a9df2-0c71-426d-b380-a3078a5ee341.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/900a9df2-0c71-426d-b380-a3078a5ee341/original=true/900a9df2-0c71-426d-b380-a3078a5ee341.jpeg",
+   "width": 1216,
+   "height": 832,
+   "prompt": "Low-poly toy train chugging through a snowy geometric forest, its carriages overflowing with faceted gift boxes and glowing paper stars, a tiny faceted conductor waving from the cab, pine trees made of stacked green triangles, clean bright lighting, minimalist style, vibrant red and teal palette",
+   "settings": "Steps 25 · CFG 3.5 · euler · 1216×832",
+   "modelHint": "Qwen ",
+   "modelLabel": "Qwen",
+   "baseModel": "Qwen",
+   "likes": 5,
+   "createdAt": "2026-12-19T15:41:29.166Z",
+   "model": "qwen-image",
+   "modelName": "Qwen Image",
+   "subject": "3D & miniature",
+   "segments": [
+    [
+     "Low-poly toy train chugging through a snowy geometric forest,",
+     "subject"
+    ],
+    [
+     "its carriages overflowing with faceted gift boxes and glowing paper stars,",
+     "light"
+    ],
+    [
+     "a tiny faceted conductor waving from the cab,",
+     "subject"
+    ],
+    [
+     "pine trees made of stacked green triangles,",
+     "subject"
+    ],
+    [
+     "clean bright lighting,",
+     "light"
+    ],
+    [
+     "minimalist style,",
+     "format"
+    ],
+    [
+     "vibrant red and teal palette",
+     "mood"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
+  {
+   "id": "civitai-152344478",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152344478",
+   "author": "Warrior_Peacefrog",
+   "authorUrl": "https://civitai.com/user/Warrior_Peacefrog",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/00eb3e5b-e37f-4944-8fbb-532589805362/width=640/00eb3e5b-e37f-4944-8fbb-532589805362.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/00eb3e5b-e37f-4944-8fbb-532589805362/original=true/00eb3e5b-e37f-4944-8fbb-532589805362.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "A towering, rigid Emerald Sentinel with a polished chrome body, glowing green eyes, and a bright emerald power core in its chest. It grips a huge sword with both hands, extended directly in front, viewed from the back.\nThe Sentinel stands in a futuristic cyberpunk weapons manufacturing facility. The background features dark atmospheric tones, glowing neon highlights, and visible robotic assembly lines, emphasizing the figure's scale.\nGlossy cinematic comic-book illustration style. Polished digital painting with expressive stylized anatomy, dimensional shading, and crisp inked contours. Saturated accent colors and highly reflective materials.\nCinematic lighting with strong specular highlights bouncing off the polished metal surfaces. The emerald core casts a soft green glow onto the surrounding area.\nDynamic composition focusing on the energy of the sword swing and the imposing presence of the Sentinel.",
+   "settings": "Steps 25 · CFG 3.5 · euler · 832×1216",
+   "modelHint": "Qwen ",
+   "modelLabel": "Qwen",
+   "baseModel": "Qwen",
+   "likes": 4,
+   "createdAt": "2026-12-16T02:46:11.505Z",
+   "model": "qwen-image",
+   "modelName": "Qwen Image",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "A towering,",
+     "subject"
+    ],
+    [
+     "rigid Emerald Sentinel with a polished chrome body,",
+     "subject"
+    ],
+    [
+     "glowing green eyes,",
+     "light"
+    ],
+    [
+     "and a bright emerald power core in its chest.",
+     "subject"
+    ],
+    [
+     "It grips a huge sword with both hands,",
+     "subject"
+    ],
+    [
+     "extended directly in front,",
+     "subject"
+    ],
+    [
+     "viewed from the back.",
+     "subject"
+    ],
+    [
+     "The Sentinel stands in a futuristic cyberpunk weapons manufacturing facility.",
+     "subject"
+    ],
+    [
+     "The background features dark atmospheric tones,",
+     "mood"
+    ],
+    [
+     "glowing neon highlights,",
+     "light"
+    ],
+    [
+     "and visible robotic assembly lines,",
+     "subject"
+    ],
+    [
+     "emphasizing the figure's scale.",
+     "other"
+    ],
+    [
+     "Glossy cinematic comic-book illustration style.",
+     "style"
+    ],
+    [
+     "Polished digital painting with expressive stylized anatomy,",
+     "style"
+    ],
+    [
+     "dimensional shading,",
+     "other"
+    ],
+    [
+     "and crisp inked contours.",
+     "other"
+    ],
+    [
+     "Saturated accent colors and highly reflective materials.",
+     "mood"
+    ],
+    [
+     "Cinematic lighting with strong specular highlights bouncing off the polished metal surfaces.",
+     "light"
+    ],
+    [
+     "The emerald core casts a soft green glow onto the surrounding area.",
+     "light"
+    ],
+    [
+     "Dynamic composition focusing on the energy of the sword swing and the imposing presence of the Sentinel.",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-20T12:35:58.486Z"
+  },
   {
    "id": "civitai-152048683",
    "source": "civitai",
@@ -225,90 +1709,6 @@
    "addedAt": "2026-12-19T12:30:07.917Z"
   },
   {
-   "id": "civitai-152099781",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152099781",
-   "author": "Mintygryph",
-   "authorUrl": "https://civitai.com/user/Mintygryph",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f57d4b67-1616-48d9-85a7-45f353a39bbf/width=640/f57d4b67-1616-48d9-85a7-45f353a39bbf.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f57d4b67-1616-48d9-85a7-45f353a39bbf/original=true/f57d4b67-1616-48d9-85a7-45f353a39bbf.jpeg",
-   "width": 896,
-   "height": 1152,
-   "prompt": "toxshnost, semi-abstract, fantasy art style, avali with white body, feathered winged arms with rainbow colored feather tips, yellow eyes, dark sclera, rainbow feathers, rainbow scale details kn snout bridge of nose, sticking out playfully purple tongue, expressive, dynamic pose dutch angle, abstract background with stars glitter clouds in background, long tail, raised tail, playful pose leaning away with hands close to chest, chest tuft, extra fluffy, yellow background",
-   "settings": "Steps 12 · CFG 1 · Euler · 896×1152",
-   "modelHint": " Furry_e6_NSFW_kroma-v0.3.1-turbo_v2.0_int8_convrot",
-   "modelLabel": "Furry_e6_NSFW_kroma-v0.3.1-turbo_v2.0_int8_convrot",
-   "baseModel": null,
-   "likes": 465,
-   "createdAt": "2026-12-13T18:27:50.974Z",
-   "model": "other",
-   "modelName": "Other",
-   "subject": "Other",
-   "segments": [
-    [
-     "toxshnost,",
-     "subject"
-    ],
-    [
-     "semi-abstract,",
-     "subject"
-    ],
-    [
-     "fantasy art style,",
-     "style"
-    ],
-    [
-     "avali with white body,",
-     "subject"
-    ],
-    [
-     "feathered winged arms with rainbow colored feather tips, yellow eyes,",
-     "subject"
-    ],
-    [
-     "dark sclera,",
-     "subject"
-    ],
-    [
-     "rainbow feathers,",
-     "subject"
-    ],
-    [
-     "rainbow scale details kn snout bridge of nose,",
-     "subject"
-    ],
-    [
-     "sticking out playfully purple tongue, expressive,",
-     "subject"
-    ],
-    [
-     "dynamic pose dutch angle,",
-     "camera"
-    ],
-    [
-     "abstract background with stars glitter clouds in background,",
-     "format"
-    ],
-    [
-     "long tail, raised tail,",
-     "other"
-    ],
-    [
-     "playful pose leaning away with hands close to chest,",
-     "mood"
-    ],
-    [
-     "chest tuft, extra fluffy,",
-     "other"
-    ],
-    [
-     "yellow background",
-     "format"
-    ]
-   ],
-   "addedAt": "2026-12-19T12:30:07.917Z"
-  },
-  {
    "id": "civitai-152070993",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152070993",
@@ -324,7 +1724,7 @@
    "modelHint": "Anima ",
    "modelLabel": "Anima",
    "baseModel": "Anima",
-   "likes": 437,
+   "likes": 584,
    "createdAt": "2026-12-13T12:38:42.791Z",
    "model": "anima",
    "modelName": "Anima",
@@ -410,6 +1810,90 @@
    "addedAt": "2026-12-19T12:30:07.917Z"
   },
   {
+   "id": "civitai-152099781",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152099781",
+   "author": "Mintygryph",
+   "authorUrl": "https://civitai.com/user/Mintygryph",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f57d4b67-1616-48d9-85a7-45f353a39bbf/width=640/f57d4b67-1616-48d9-85a7-45f353a39bbf.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f57d4b67-1616-48d9-85a7-45f353a39bbf/original=true/f57d4b67-1616-48d9-85a7-45f353a39bbf.jpeg",
+   "width": 896,
+   "height": 1152,
+   "prompt": "toxshnost, semi-abstract, fantasy art style, avali with white body, feathered winged arms with rainbow colored feather tips, yellow eyes, dark sclera, rainbow feathers, rainbow scale details kn snout bridge of nose, sticking out playfully purple tongue, expressive, dynamic pose dutch angle, abstract background with stars glitter clouds in background, long tail, raised tail, playful pose leaning away with hands close to chest, chest tuft, extra fluffy, yellow background",
+   "settings": "Steps 12 · CFG 1 · Euler · 896×1152",
+   "modelHint": " Furry_e6_NSFW_kroma-v0.3.1-turbo_v2.0_int8_convrot",
+   "modelLabel": "Furry_e6_NSFW_kroma-v0.3.1-turbo_v2.0_int8_convrot",
+   "baseModel": null,
+   "likes": 580,
+   "createdAt": "2026-12-13T18:27:50.974Z",
+   "model": "other",
+   "modelName": "Other",
+   "subject": "Other",
+   "segments": [
+    [
+     "toxshnost,",
+     "subject"
+    ],
+    [
+     "semi-abstract,",
+     "subject"
+    ],
+    [
+     "fantasy art style,",
+     "style"
+    ],
+    [
+     "avali with white body,",
+     "subject"
+    ],
+    [
+     "feathered winged arms with rainbow colored feather tips, yellow eyes,",
+     "subject"
+    ],
+    [
+     "dark sclera,",
+     "subject"
+    ],
+    [
+     "rainbow feathers,",
+     "subject"
+    ],
+    [
+     "rainbow scale details kn snout bridge of nose,",
+     "subject"
+    ],
+    [
+     "sticking out playfully purple tongue, expressive,",
+     "subject"
+    ],
+    [
+     "dynamic pose dutch angle,",
+     "camera"
+    ],
+    [
+     "abstract background with stars glitter clouds in background,",
+     "format"
+    ],
+    [
+     "long tail, raised tail,",
+     "other"
+    ],
+    [
+     "playful pose leaning away with hands close to chest,",
+     "mood"
+    ],
+    [
+     "chest tuft, extra fluffy,",
+     "other"
+    ],
+    [
+     "yellow background",
+     "format"
+    ]
+   ],
+   "addedAt": "2026-12-19T12:30:07.917Z"
+  },
+  {
    "id": "civitai-152324531",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152324531",
@@ -424,7 +1908,7 @@
    "modelHint": " Midjourney",
    "modelLabel": "Midjourney",
    "baseModel": null,
-   "likes": 435,
+   "likes": 482,
    "createdAt": "2026-12-16T02:24:00.000Z",
    "model": "midjourney",
    "modelName": "Midjourney",
@@ -560,7 +2044,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 152,
+   "likes": 159,
    "createdAt": "2026-12-16T22:32:17.777Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -628,7 +2112,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 137,
+   "likes": 143,
    "createdAt": "2026-12-15T17:51:55.384Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -680,7 +2164,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 136,
+   "likes": 143,
    "createdAt": "2026-12-16T18:12:15.795Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -728,7 +2212,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 130,
+   "likes": 132,
    "createdAt": "2026-12-15T21:15:00.000Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -1058,95 +2542,6 @@
    "addedAt": "2026-12-19T12:30:07.917Z"
   },
   {
-   "id": "civitai-152287188",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152287188",
-   "author": "Fitzgerald_P_K_",
-   "authorUrl": "https://civitai.com/user/Fitzgerald_P_K_",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/20e944b0-6be7-4f0d-8d6b-e4af08a502d0/width=640/20e944b0-6be7-4f0d-8d6b-e4af08a502d0.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/20e944b0-6be7-4f0d-8d6b-e4af08a502d0/original=true/20e944b0-6be7-4f0d-8d6b-e4af08a502d0.jpeg",
-   "width": 1752,
-   "height": 2336,
-   "prompt": "你基于这个图的外貌，外貌和二次元画风不要产生任何变化，改变背景，并且使用一个比较有张力和性格特点的动作和构图，再添加文字，让它看起来像是一个真正的时尚杂志的封面风格。杂志的名字叫做BUZZ FASHION，文字用全英文。",
-   "settings": "1752×2336",
-   "modelHint": "Nano Banana ",
-   "modelLabel": "Nano Banana",
-   "baseModel": "Nano Banana",
-   "likes": 21,
-   "createdAt": "2026-12-15T14:31:02.039Z",
-   "model": "nano-banana",
-   "modelName": "Nano Banana (Gemini Image)",
-   "subject": "Other",
-   "segments": [
-    [
-     "你基于这个图的外貌，外貌和二次元画风不要产生任何变化，改变背景，并且使用一个比较有张力和性格特点的动作和构图，再添加文字，让它看起来像是一个真正的时尚杂志的封面风格。杂志的名字叫做BUZZ FASHION，文字用全英文。",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-12-19T12:30:07.917Z"
-  },
-  {
-   "id": "civitai-152070682",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152070682",
-   "author": "dunttaco",
-   "authorUrl": "https://civitai.com/user/dunttaco",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7/width=640/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7/original=true/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7.jpeg",
-   "width": 1024,
-   "height": 1024,
-   "prompt": "an abstract amorphous form with no fixed shape, swirling and shifting mass, organic flowing silhouette, intricate detailed texture covering its entire surface, dramatic lighting, contrasting background, highly detailed, cinematic composition, masterpiece",
-   "negative": "blurry, low detail, low quality, deformed, distorted, flat lighting, dull colors, washed out, plain background, cartoon, sketch, watermark, text, signature, extra limbs, disfigured, bad anatomy",
-   "settings": "Steps 30 · CFG 7 · Euler a · 1024×1024",
-   "modelHint": "SDXL 1.0 ",
-   "modelLabel": "SDXL 1.0",
-   "baseModel": "SDXL 1.0",
-   "likes": 15,
-   "createdAt": "2026-12-13T12:33:44.535Z",
-   "model": "sdxl",
-   "modelName": "Stable Diffusion / SDXL",
-   "subject": "Other",
-   "segments": [
-    [
-     "an abstract amorphous form with no fixed shape,",
-     "subject"
-    ],
-    [
-     "swirling and shifting mass,",
-     "subject"
-    ],
-    [
-     "organic flowing silhouette,",
-     "subject"
-    ],
-    [
-     "intricate detailed texture covering its entire surface,",
-     "format"
-    ],
-    [
-     "dramatic lighting,",
-     "light"
-    ],
-    [
-     "contrasting background,",
-     "format"
-    ],
-    [
-     "highly detailed,",
-     "format"
-    ],
-    [
-     "cinematic composition,",
-     "format"
-    ],
-    [
-     "masterpiece",
-     "style"
-    ]
-   ],
-   "addedAt": "2026-12-19T12:30:07.917Z"
-  },
-  {
    "id": "civitai-152554817",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152554817",
@@ -1161,7 +2556,7 @@
    "modelHint": "SDXL 1.0 ",
    "modelLabel": "SDXL 1.0",
    "baseModel": "SDXL 1.0",
-   "likes": 15,
+   "likes": 23,
    "createdAt": "2026-12-18T01:49:24.779Z",
    "model": "sdxl",
    "modelName": "Stable Diffusion / SDXL",
@@ -1254,6 +2649,131 @@
     [
      "dynamic led motion lines",
      "other"
+    ]
+   ],
+   "addedAt": "2026-12-19T12:30:07.917Z"
+  },
+  {
+   "id": "civitai-152597739",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152597739",
+   "author": "28birded",
+   "authorUrl": "https://civitai.com/user/28birded",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b93f27b5-2167-4da0-b06f-f8762d11556b/width=640/b93f27b5-2167-4da0-b06f-f8762d11556b.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b93f27b5-2167-4da0-b06f-f8762d11556b/original=true/b93f27b5-2167-4da0-b06f-f8762d11556b.jpeg",
+   "width": 832,
+   "height": 1216,
+   "prompt": "PICKLE RICK! except he's not a pickle he's electricity. \"I'M BUZZLE RICK!\"",
+   "settings": "Steps 25 · CFG 3.5 · euler · 832×1216",
+   "modelHint": "Flux.1 D ",
+   "modelLabel": "Flux.1 D",
+   "baseModel": "Flux.1 D",
+   "likes": 23,
+   "createdAt": "2026-12-18T13:29:45.602Z",
+   "model": "flux",
+   "modelName": "FLUX",
+   "subject": "Other",
+   "segments": [
+    [
+     "PICKLE RICK!",
+     "subject"
+    ],
+    [
+     "except he's not a pickle he's electricity.",
+     "subject"
+    ],
+    [
+     "\"I'M BUZZLE RICK!\"",
+     "other"
+    ]
+   ],
+   "addedAt": "2026-12-19T12:30:07.917Z"
+  },
+  {
+   "id": "civitai-152287188",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152287188",
+   "author": "Fitzgerald_P_K_",
+   "authorUrl": "https://civitai.com/user/Fitzgerald_P_K_",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/20e944b0-6be7-4f0d-8d6b-e4af08a502d0/width=640/20e944b0-6be7-4f0d-8d6b-e4af08a502d0.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/20e944b0-6be7-4f0d-8d6b-e4af08a502d0/original=true/20e944b0-6be7-4f0d-8d6b-e4af08a502d0.jpeg",
+   "width": 1752,
+   "height": 2336,
+   "prompt": "你基于这个图的外貌，外貌和二次元画风不要产生任何变化，改变背景，并且使用一个比较有张力和性格特点的动作和构图，再添加文字，让它看起来像是一个真正的时尚杂志的封面风格。杂志的名字叫做BUZZ FASHION，文字用全英文。",
+   "settings": "1752×2336",
+   "modelHint": "Nano Banana ",
+   "modelLabel": "Nano Banana",
+   "baseModel": "Nano Banana",
+   "likes": 22,
+   "createdAt": "2026-12-15T14:31:02.039Z",
+   "model": "nano-banana",
+   "modelName": "Nano Banana (Gemini Image)",
+   "subject": "Other",
+   "segments": [
+    [
+     "你基于这个图的外貌，外貌和二次元画风不要产生任何变化，改变背景，并且使用一个比较有张力和性格特点的动作和构图，再添加文字，让它看起来像是一个真正的时尚杂志的封面风格。杂志的名字叫做BUZZ FASHION，文字用全英文。",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-19T12:30:07.917Z"
+  },
+  {
+   "id": "civitai-152070682",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152070682",
+   "author": "dunttaco",
+   "authorUrl": "https://civitai.com/user/dunttaco",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7/width=640/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7/original=true/0dd0280e-0ec1-4ac7-bf6c-3e9c3ef1dde7.jpeg",
+   "width": 1024,
+   "height": 1024,
+   "prompt": "an abstract amorphous form with no fixed shape, swirling and shifting mass, organic flowing silhouette, intricate detailed texture covering its entire surface, dramatic lighting, contrasting background, highly detailed, cinematic composition, masterpiece",
+   "negative": "blurry, low detail, low quality, deformed, distorted, flat lighting, dull colors, washed out, plain background, cartoon, sketch, watermark, text, signature, extra limbs, disfigured, bad anatomy",
+   "settings": "Steps 30 · CFG 7 · Euler a · 1024×1024",
+   "modelHint": "SDXL 1.0 ",
+   "modelLabel": "SDXL 1.0",
+   "baseModel": "SDXL 1.0",
+   "likes": 15,
+   "createdAt": "2026-12-13T12:33:44.535Z",
+   "model": "sdxl",
+   "modelName": "Stable Diffusion / SDXL",
+   "subject": "Other",
+   "segments": [
+    [
+     "an abstract amorphous form with no fixed shape,",
+     "subject"
+    ],
+    [
+     "swirling and shifting mass,",
+     "subject"
+    ],
+    [
+     "organic flowing silhouette,",
+     "subject"
+    ],
+    [
+     "intricate detailed texture covering its entire surface,",
+     "format"
+    ],
+    [
+     "dramatic lighting,",
+     "light"
+    ],
+    [
+     "contrasting background,",
+     "format"
+    ],
+    [
+     "highly detailed,",
+     "format"
+    ],
+    [
+     "cinematic composition,",
+     "format"
+    ],
+    [
+     "masterpiece",
+     "style"
     ]
    ],
    "addedAt": "2026-12-19T12:30:07.917Z"
@@ -1408,42 +2928,6 @@
     [
      "8k",
      "format"
-    ]
-   ],
-   "addedAt": "2026-12-19T12:30:07.917Z"
-  },
-  {
-   "id": "civitai-152597739",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152597739",
-   "author": "28birded",
-   "authorUrl": "https://civitai.com/user/28birded",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b93f27b5-2167-4da0-b06f-f8762d11556b/width=640/b93f27b5-2167-4da0-b06f-f8762d11556b.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b93f27b5-2167-4da0-b06f-f8762d11556b/original=true/b93f27b5-2167-4da0-b06f-f8762d11556b.jpeg",
-   "width": 832,
-   "height": 1216,
-   "prompt": "PICKLE RICK! except he's not a pickle he's electricity. \"I'M BUZZLE RICK!\"",
-   "settings": "Steps 25 · CFG 3.5 · euler · 832×1216",
-   "modelHint": "Flux.1 D ",
-   "modelLabel": "Flux.1 D",
-   "baseModel": "Flux.1 D",
-   "likes": 13,
-   "createdAt": "2026-12-18T13:29:45.602Z",
-   "model": "flux",
-   "modelName": "FLUX",
-   "subject": "Other",
-   "segments": [
-    [
-     "PICKLE RICK!",
-     "subject"
-    ],
-    [
-     "except he's not a pickle he's electricity.",
-     "subject"
-    ],
-    [
-     "\"I'M BUZZLE RICK!\"",
-     "other"
     ]
    ],
    "addedAt": "2026-12-19T12:30:07.917Z"
@@ -2177,6 +3661,130 @@
    "addedAt": "2026-12-19T12:30:07.917Z"
   },
   {
+   "id": "civitai-152113885",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152113885",
+   "author": "TijuanaSlumlord",
+   "authorUrl": "https://civitai.com/user/TijuanaSlumlord",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/76574bf3-7232-4a4e-8d0b-84320da4e53e/width=640/76574bf3-7232-4a4e-8d0b-84320da4e53e.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/76574bf3-7232-4a4e-8d0b-84320da4e53e/original=true/76574bf3-7232-4a4e-8d0b-84320da4e53e.jpeg",
+   "width": 832,
+   "height": 1280,
+   "prompt": "A flamboyant, cape-clad villain with a grandiose, upturned mustache and a mischievous glint in his eye sits astride a comically oversized, grinning great white shark, which is adorned with a simple leather saddle and a prominent, humming red laser mounted on its forehead like a crown. The scene is set in a serene, dreamlike expanse of calm, golden-hued water that melts into a softly blurred background of hazy, amber-lit skies and indistinct, peaceful shapes. The atmosphere is bathed in a warm, gentle, and tender light that creates a surreal juxtaposition with the villain's plotting nature and the shark's absurd weaponry. Rendered in a soft, digital painting style with flowing, gentle lines and a muted, warm color palette, the textures appear smooth and painterly, as if brushed with light. Subtle details like the delicate ripple of the water around the shark's body, the faint, glowing red halo from the laser's emitter, and a few whimsical, floating bubbles add to the scene's ridiculous yet serene charm.",
+   "settings": "Steps 8 · CFG 1 · Euler · 832×1280",
+   "modelHint": "Krea 2 Turbo kromaKrea2_opd.safetensors",
+   "modelLabel": "Krea 2 Turbo · kromaKrea2_opd.safetensors",
+   "baseModel": "Krea 2 Turbo",
+   "likes": 1649,
+   "createdAt": "2026-12-13T21:35:19.826Z",
+   "model": "krea",
+   "modelName": "Krea",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "A flamboyant,",
+     "subject"
+    ],
+    [
+     "cape-clad villain with a grandiose,",
+     "subject"
+    ],
+    [
+     "upturned mustache and a mischievous glint in his eye sits astride a comically oversized,",
+     "subject"
+    ],
+    [
+     "grinning great white shark,",
+     "subject"
+    ],
+    [
+     "which is adorned with a simple leather saddle and a prominent,",
+     "subject"
+    ],
+    [
+     "humming red laser mounted on its forehead like a crown.",
+     "subject"
+    ],
+    [
+     "The scene is set in a serene,",
+     "mood"
+    ],
+    [
+     "dreamlike expanse of calm,",
+     "mood"
+    ],
+    [
+     "golden-hued water that melts into a softly blurred background of hazy,",
+     "format"
+    ],
+    [
+     "amber-lit skies and indistinct,",
+     "light"
+    ],
+    [
+     "peaceful shapes.",
+     "mood"
+    ],
+    [
+     "The atmosphere is bathed in a warm,",
+     "mood"
+    ],
+    [
+     "gentle,",
+     "subject"
+    ],
+    [
+     "and tender light that creates a surreal juxtaposition with the villain's plotting nature and the shark's absurd weaponry.",
+     "subject"
+    ],
+    [
+     "Rendered in a soft,",
+     "other"
+    ],
+    [
+     "digital painting style with flowing,",
+     "style"
+    ],
+    [
+     "gentle lines and a muted,",
+     "mood"
+    ],
+    [
+     "warm color palette,",
+     "mood"
+    ],
+    [
+     "the textures appear smooth and painterly,",
+     "subject"
+    ],
+    [
+     "as if brushed with light.",
+     "light"
+    ],
+    [
+     "Subtle details like the delicate ripple of the water around the shark's body,",
+     "subject"
+    ],
+    [
+     "the faint,",
+     "other"
+    ],
+    [
+     "glowing red halo from the laser's emitter,",
+     "light"
+    ],
+    [
+     "and a few whimsical,",
+     "mood"
+    ],
+    [
+     "floating bubbles add to the scene's ridiculous yet serene charm.",
+     "mood"
+    ]
+   ],
+   "addedAt": "2026-12-18T13:00:41.521Z"
+  },
+  {
    "id": "civitai-152024191",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152024191",
@@ -2317,130 +3925,6 @@
    "addedAt": "2026-12-18T13:00:41.521Z"
   },
   {
-   "id": "civitai-152113885",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152113885",
-   "author": "TijuanaSlumlord",
-   "authorUrl": "https://civitai.com/user/TijuanaSlumlord",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/76574bf3-7232-4a4e-8d0b-84320da4e53e/width=640/76574bf3-7232-4a4e-8d0b-84320da4e53e.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/76574bf3-7232-4a4e-8d0b-84320da4e53e/original=true/76574bf3-7232-4a4e-8d0b-84320da4e53e.jpeg",
-   "width": 832,
-   "height": 1280,
-   "prompt": "A flamboyant, cape-clad villain with a grandiose, upturned mustache and a mischievous glint in his eye sits astride a comically oversized, grinning great white shark, which is adorned with a simple leather saddle and a prominent, humming red laser mounted on its forehead like a crown. The scene is set in a serene, dreamlike expanse of calm, golden-hued water that melts into a softly blurred background of hazy, amber-lit skies and indistinct, peaceful shapes. The atmosphere is bathed in a warm, gentle, and tender light that creates a surreal juxtaposition with the villain's plotting nature and the shark's absurd weaponry. Rendered in a soft, digital painting style with flowing, gentle lines and a muted, warm color palette, the textures appear smooth and painterly, as if brushed with light. Subtle details like the delicate ripple of the water around the shark's body, the faint, glowing red halo from the laser's emitter, and a few whimsical, floating bubbles add to the scene's ridiculous yet serene charm.",
-   "settings": "Steps 8 · CFG 1 · Euler · 832×1280",
-   "modelHint": "Krea 2 Turbo kromaKrea2_opd.safetensors",
-   "modelLabel": "Krea 2 Turbo · kromaKrea2_opd.safetensors",
-   "baseModel": "Krea 2 Turbo",
-   "likes": 1406,
-   "createdAt": "2026-12-13T21:35:19.826Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Illustration",
-   "segments": [
-    [
-     "A flamboyant,",
-     "subject"
-    ],
-    [
-     "cape-clad villain with a grandiose,",
-     "subject"
-    ],
-    [
-     "upturned mustache and a mischievous glint in his eye sits astride a comically oversized,",
-     "subject"
-    ],
-    [
-     "grinning great white shark,",
-     "subject"
-    ],
-    [
-     "which is adorned with a simple leather saddle and a prominent,",
-     "subject"
-    ],
-    [
-     "humming red laser mounted on its forehead like a crown.",
-     "subject"
-    ],
-    [
-     "The scene is set in a serene,",
-     "mood"
-    ],
-    [
-     "dreamlike expanse of calm,",
-     "mood"
-    ],
-    [
-     "golden-hued water that melts into a softly blurred background of hazy,",
-     "format"
-    ],
-    [
-     "amber-lit skies and indistinct,",
-     "light"
-    ],
-    [
-     "peaceful shapes.",
-     "mood"
-    ],
-    [
-     "The atmosphere is bathed in a warm,",
-     "mood"
-    ],
-    [
-     "gentle,",
-     "subject"
-    ],
-    [
-     "and tender light that creates a surreal juxtaposition with the villain's plotting nature and the shark's absurd weaponry.",
-     "subject"
-    ],
-    [
-     "Rendered in a soft,",
-     "other"
-    ],
-    [
-     "digital painting style with flowing,",
-     "style"
-    ],
-    [
-     "gentle lines and a muted,",
-     "mood"
-    ],
-    [
-     "warm color palette,",
-     "mood"
-    ],
-    [
-     "the textures appear smooth and painterly,",
-     "subject"
-    ],
-    [
-     "as if brushed with light.",
-     "light"
-    ],
-    [
-     "Subtle details like the delicate ripple of the water around the shark's body,",
-     "subject"
-    ],
-    [
-     "the faint,",
-     "other"
-    ],
-    [
-     "glowing red halo from the laser's emitter,",
-     "light"
-    ],
-    [
-     "and a few whimsical,",
-     "mood"
-    ],
-    [
-     "floating bubbles add to the scene's ridiculous yet serene charm.",
-     "mood"
-    ]
-   ],
-   "addedAt": "2026-12-18T13:00:41.521Z"
-  },
-  {
    "id": "civitai-152099386",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152099386",
@@ -2455,7 +3939,7 @@
    "modelHint": "Krea 2 Turbo kroma-v0.3.1-turbo-opd",
    "modelLabel": "Krea 2 Turbo · kroma-v0.3.1-turbo-opd",
    "baseModel": "Krea 2 Turbo",
-   "likes": 1310,
+   "likes": 1513,
    "createdAt": "2026-12-13T18:55:33.299Z",
    "model": "krea",
    "modelName": "Krea",
@@ -2671,7 +4155,7 @@
    "modelHint": " Midjourney",
    "modelLabel": "Midjourney",
    "baseModel": null,
-   "likes": 819,
+   "likes": 1051,
    "createdAt": "2026-12-16T01:23:00.000Z",
    "model": "midjourney",
    "modelName": "Midjourney",
@@ -2788,7 +4272,7 @@
    "modelHint": "MOSS Image mossImage_base_bf16",
    "modelLabel": "MOSS Image · mossImage_base_bf16",
    "baseModel": "MOSS Image",
-   "likes": 649,
+   "likes": 821,
    "createdAt": "2026-12-14T10:57:16.905Z",
    "model": "moss-image",
    "modelName": "MOSS Image",
@@ -2889,7 +4373,7 @@
    "modelHint": "MOSS Image moss_image_sft_int8_convrot",
    "modelLabel": "MOSS Image · moss_image_sft_int8_convrot",
    "baseModel": "MOSS Image",
-   "likes": 582,
+   "likes": 757,
    "createdAt": "2026-12-15T20:47:30.859Z",
    "model": "moss-image",
    "modelName": "MOSS Image",
@@ -3033,7 +4517,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 193,
+   "likes": 206,
    "createdAt": "2026-12-15T18:15:36.041Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -3149,7 +4633,7 @@
    "modelHint": "Flux.1 D flux_dev",
    "modelLabel": "Flux.1 D · flux_dev",
    "baseModel": "Flux.1 D",
-   "likes": 157,
+   "likes": 161,
    "createdAt": "2026-12-17T11:55:25.635Z",
    "model": "flux",
    "modelName": "FLUX",
@@ -3353,7 +4837,7 @@
    "modelHint": "Flux.1 D flux_dev",
    "modelLabel": "Flux.1 D · flux_dev",
    "baseModel": "Flux.1 D",
-   "likes": 77,
+   "likes": 82,
    "createdAt": "2026-12-18T04:53:10.692Z",
    "model": "flux",
    "modelName": "FLUX",
@@ -3471,6 +4955,38 @@
    "addedAt": "2026-12-18T13:00:41.521Z"
   },
   {
+   "id": "civitai-152136012",
+   "source": "civitai",
+   "sourceUrl": "https://civitai.com/images/152136012",
+   "author": "mintchocobunni",
+   "authorUrl": "https://civitai.com/user/mintchocobunni",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/36c1b930-44ef-4d37-88a8-f4344e2562a4/width=640/36c1b930-44ef-4d37-88a8-f4344e2562a4.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/36c1b930-44ef-4d37-88a8-f4344e2562a4/original=true/36c1b930-44ef-4d37-88a8-f4344e2562a4.jpeg",
+   "width": 1408,
+   "height": 768,
+   "prompt": "make an image of an anthropomorphic cartoon border collie saying \"It might be helpful if you donated buzz, helps me out a ton!\" there are blue and yellow lightning bolt icons surrounding him.",
+   "settings": "1408×768",
+   "modelHint": "Nano Banana ",
+   "modelLabel": "Nano Banana",
+   "baseModel": "Nano Banana",
+   "likes": 38,
+   "createdAt": "2026-12-14T02:21:25.220Z",
+   "model": "nano-banana",
+   "modelName": "Nano Banana (Gemini Image)",
+   "subject": "Illustration",
+   "segments": [
+    [
+     "make an image of an anthropomorphic cartoon border collie saying \"It might be helpful if you donated buzz,",
+     "subject"
+    ],
+    [
+     "helps me out a ton!\" there are blue and yellow lightning bolt icons surrounding him.",
+     "subject"
+    ]
+   ],
+   "addedAt": "2026-12-18T13:00:41.521Z"
+  },
+  {
    "id": "civitai-152286298",
    "source": "civitai",
    "sourceUrl": "https://civitai.com/images/152286298",
@@ -3507,33 +5023,53 @@
    "addedAt": "2026-12-18T13:00:41.521Z"
   },
   {
-   "id": "civitai-152136012",
+   "id": "civitai-152527673",
    "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152136012",
-   "author": "mintchocobunni",
-   "authorUrl": "https://civitai.com/user/mintchocobunni",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/36c1b930-44ef-4d37-88a8-f4344e2562a4/width=640/36c1b930-44ef-4d37-88a8-f4344e2562a4.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/36c1b930-44ef-4d37-88a8-f4344e2562a4/original=true/36c1b930-44ef-4d37-88a8-f4344e2562a4.jpeg",
-   "width": 1408,
-   "height": 768,
-   "prompt": "make an image of an anthropomorphic cartoon border collie saying \"It might be helpful if you donated buzz, helps me out a ton!\" there are blue and yellow lightning bolt icons surrounding him.",
-   "settings": "1408×768",
-   "modelHint": "Nano Banana ",
-   "modelLabel": "Nano Banana",
-   "baseModel": "Nano Banana",
-   "likes": 37,
-   "createdAt": "2026-12-14T02:21:25.220Z",
-   "model": "nano-banana",
-   "modelName": "Nano Banana (Gemini Image)",
-   "subject": "Illustration",
+   "sourceUrl": "https://civitai.com/images/152527673",
+   "author": "DiM_G_M",
+   "authorUrl": "https://civitai.com/user/DiM_G_M",
+   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/935520a4-2127-424f-8dc1-7220eb0a3e20/width=640/935520a4-2127-424f-8dc1-7220eb0a3e20.jpeg",
+   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/935520a4-2127-424f-8dc1-7220eb0a3e20/original=true/935520a4-2127-424f-8dc1-7220eb0a3e20.jpeg",
+   "width": 1728,
+   "height": 2304,
+   "prompt": "A movie poster featuring a lone cowboy in the style of a spaghetti western—a close-up shot with a hypnotic gaze directed at the camera. His hand is extended forward, filled with gold coins marked with a \"Buzz\" lightning-bolt symbol. The title reads: \"For a Fistful of Buzz.\" High cinematic quality, hyper-detailed facial skin, and shallow depth of field (DOF).",
+   "settings": "CFG 5 · 1728×2304",
+   "modelHint": "Seedream ",
+   "modelLabel": "Seedream",
+   "baseModel": "Seedream",
+   "likes": 34,
+   "createdAt": "2026-12-17T20:01:36.867Z",
+   "model": "seedream",
+   "modelName": "Seedream",
+   "subject": "Poster & type",
    "segments": [
     [
-     "make an image of an anthropomorphic cartoon border collie saying \"It might be helpful if you donated buzz,",
+     "A movie poster featuring a lone cowboy in the style of a spaghetti western—a close-up shot with a hypnotic gaze directed at the camera.",
+     "camera"
+    ],
+    [
+     "His hand is extended forward,",
      "subject"
     ],
     [
-     "helps me out a ton!\" there are blue and yellow lightning bolt icons surrounding him.",
+     "filled with gold coins marked with a \"Buzz\" lightning-bolt symbol.",
      "subject"
+    ],
+    [
+     "The title reads:",
+     "subject"
+    ],
+    [
+     "\"For a Fistful of Buzz.\" High cinematic quality,",
+     "style"
+    ],
+    [
+     "hyper-detailed facial skin,",
+     "other"
+    ],
+    [
+     "and shallow depth of field (DOF).",
+     "camera"
     ]
    ],
    "addedAt": "2026-12-18T13:00:41.521Z"
@@ -3553,7 +5089,7 @@
    "modelHint": "Seedream ",
    "modelLabel": "Seedream",
    "baseModel": "Seedream",
-   "likes": 27,
+   "likes": 28,
    "createdAt": "2026-12-15T22:15:05.343Z",
    "model": "seedream",
    "modelName": "Seedream",
@@ -3653,7 +5189,7 @@
    "modelHint": "Seedream ",
    "modelLabel": "Seedream",
    "baseModel": "Seedream",
-   "likes": 25,
+   "likes": 26,
    "createdAt": "2026-12-16T09:03:17.715Z",
    "model": "seedream",
    "modelName": "Seedream",
@@ -3706,58 +5242,6 @@
     [
      "A masterpiece.",
      "style"
-    ]
-   ],
-   "addedAt": "2026-12-18T13:00:41.521Z"
-  },
-  {
-   "id": "civitai-152527673",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/152527673",
-   "author": "DiM_G_M",
-   "authorUrl": "https://civitai.com/user/DiM_G_M",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/935520a4-2127-424f-8dc1-7220eb0a3e20/width=640/935520a4-2127-424f-8dc1-7220eb0a3e20.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/935520a4-2127-424f-8dc1-7220eb0a3e20/original=true/935520a4-2127-424f-8dc1-7220eb0a3e20.jpeg",
-   "width": 1728,
-   "height": 2304,
-   "prompt": "A movie poster featuring a lone cowboy in the style of a spaghetti western—a close-up shot with a hypnotic gaze directed at the camera. His hand is extended forward, filled with gold coins marked with a \"Buzz\" lightning-bolt symbol. The title reads: \"For a Fistful of Buzz.\" High cinematic quality, hyper-detailed facial skin, and shallow depth of field (DOF).",
-   "settings": "CFG 5 · 1728×2304",
-   "modelHint": "Seedream ",
-   "modelLabel": "Seedream",
-   "baseModel": "Seedream",
-   "likes": 19,
-   "createdAt": "2026-12-17T20:01:36.867Z",
-   "model": "seedream",
-   "modelName": "Seedream",
-   "subject": "Poster & type",
-   "segments": [
-    [
-     "A movie poster featuring a lone cowboy in the style of a spaghetti western—a close-up shot with a hypnotic gaze directed at the camera.",
-     "camera"
-    ],
-    [
-     "His hand is extended forward,",
-     "subject"
-    ],
-    [
-     "filled with gold coins marked with a \"Buzz\" lightning-bolt symbol.",
-     "subject"
-    ],
-    [
-     "The title reads:",
-     "subject"
-    ],
-    [
-     "\"For a Fistful of Buzz.\" High cinematic quality,",
-     "style"
-    ],
-    [
-     "hyper-detailed facial skin,",
-     "other"
-    ],
-    [
-     "and shallow depth of field (DOF).",
-     "camera"
     ]
    ],
    "addedAt": "2026-12-18T13:00:41.521Z"
@@ -4261,7 +5745,7 @@
    "modelHint": " moss_image_heal_int8_convrot",
    "modelLabel": "moss_image_heal_int8_convrot",
    "baseModel": null,
-   "likes": 885,
+   "likes": 1071,
    "createdAt": "2026-12-14T14:12:49.001Z",
    "model": "sdxl",
    "modelName": "Stable Diffusion / SDXL",
@@ -4373,7 +5857,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 755,
+   "likes": 912,
    "createdAt": "2026-12-13T21:15:00.000Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -4922,7 +6406,7 @@
    "modelHint": "Nano Banana ",
    "modelLabel": "Nano Banana",
    "baseModel": "Nano Banana",
-   "likes": 52,
+   "likes": 55,
    "createdAt": "2026-12-15T20:22:54.704Z",
    "model": "nano-banana",
    "modelName": "Nano Banana (Gemini Image)",
@@ -4970,7 +6454,7 @@
    "modelHint": "Seedream ",
    "modelLabel": "Seedream",
    "baseModel": "Seedream",
-   "likes": 49,
+   "likes": 50,
    "createdAt": "2026-12-16T09:24:05.491Z",
    "model": "seedream",
    "modelName": "Seedream",
@@ -5934,7 +7418,7 @@
    "modelHint": "MOSS Image ",
    "modelLabel": "MOSS Image",
    "baseModel": "MOSS Image",
-   "likes": 905,
+   "likes": 1079,
    "createdAt": "2026-12-14T14:35:11.742Z",
    "model": "moss-image",
    "modelName": "MOSS Image",
@@ -6098,7 +7582,7 @@
    "modelHint": "Nano Banana ",
    "modelLabel": "Nano Banana",
    "baseModel": "Nano Banana",
-   "likes": 104,
+   "likes": 111,
    "createdAt": "2026-12-15T21:50:00.000Z",
    "model": "nano-banana",
    "modelName": "Nano Banana (Gemini Image)",
@@ -7860,7 +9344,7 @@
    "modelHint": "Nano Banana ",
    "modelLabel": "Nano Banana",
    "baseModel": "Nano Banana",
-   "likes": 56,
+   "likes": 57,
    "createdAt": "2026-12-14T12:18:01.928Z",
    "model": "nano-banana",
    "modelName": "Nano Banana (Gemini Image)",
@@ -9294,7 +10778,7 @@
    "modelHint": "OpenAI ",
    "modelLabel": "OpenAI",
    "baseModel": "OpenAI",
-   "likes": 672,
+   "likes": 764,
    "createdAt": "2026-12-14T01:45:00.000Z",
    "model": "gpt-image",
    "modelName": "GPT Image",
@@ -46627,2121 +48111,6 @@
     ]
    ],
    "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-150110579",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150110579",
-   "author": "Warrior_Peacefrog",
-   "authorUrl": "https://civitai.com/user/Warrior_Peacefrog",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e9a9a995-0da7-4356-b3c9-32ef93d1cd56/width=640/e9a9a995-0da7-4356-b3c9-32ef93d1cd56.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e9a9a995-0da7-4356-b3c9-32ef93d1cd56/original=true/e9a9a995-0da7-4356-b3c9-32ef93d1cd56.jpeg",
-   "width": 832,
-   "height": 1216,
-   "prompt": "pr0xy, sitting down at the table, plate of food in front of her, holding a fork, smiling, thanksgiving dinner, thanksgiving turkey, in dining room, table with a large turkey on serving plate, cranberry sauce, mashed potatoes, greenbeen casserole, open window with fall leaves falling, family setting,\nStyle is cinematic illustration, dramatic environmental lighting, glossy graphic novel style",
-   "settings": "Steps 25 · CFG 3.5 · euler · 832×1216",
-   "modelHint": "Qwen ",
-   "modelLabel": "Qwen",
-   "baseModel": "Qwen",
-   "likes": 47,
-   "createdAt": "2026-11-24T21:26:21.807Z",
-   "model": "qwen-image",
-   "modelName": "Qwen Image",
-   "subject": "Food",
-   "segments": [
-    [
-     "pr0xy,",
-     "subject"
-    ],
-    [
-     "sitting down at the table,",
-     "subject"
-    ],
-    [
-     "plate of food in front of her,",
-     "subject"
-    ],
-    [
-     "holding a fork, smiling,",
-     "subject"
-    ],
-    [
-     "thanksgiving dinner,",
-     "subject"
-    ],
-    [
-     "thanksgiving turkey,",
-     "subject"
-    ],
-    [
-     "in dining room,",
-     "subject"
-    ],
-    [
-     "table with a large turkey on serving plate,",
-     "subject"
-    ],
-    [
-     "cranberry sauce,",
-     "other"
-    ],
-    [
-     "mashed potatoes,",
-     "other"
-    ],
-    [
-     "greenbeen casserole,",
-     "other"
-    ],
-    [
-     "open window with fall leaves falling,",
-     "subject"
-    ],
-    [
-     "family setting,",
-     "other"
-    ],
-    [
-     "Style is cinematic illustration,",
-     "style"
-    ],
-    [
-     "dramatic environmental lighting,",
-     "light"
-    ],
-    [
-     "glossy graphic novel style",
-     "style"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-150053215",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150053215",
-   "author": "NJordan",
-   "authorUrl": "https://civitai.com/user/NJordan",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6cffe969-6c9d-4def-9718-8db72cc4c3b2/width=640/6cffe969-6c9d-4def-9718-8db72cc4c3b2.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6cffe969-6c9d-4def-9718-8db72cc4c3b2/original=true/6cffe969-6c9d-4def-9718-8db72cc4c3b2.jpeg",
-   "width": 896,
-   "height": 1152,
-   "prompt": "A whimsical soft digital painting, Masterpiece, high quality, Oil Painting, a pale frail young teen steam punk princess standing inside a labrynth, looking saddly at the viewer, storybook-inspired folk art with dreamlike details. the universe loves me, she send me light of love, and I accept it, looks like a fashion model, fantastical, Oil painting by John Singer Sargent. focus on the girl, Masterpiece, intricate lines, intriguing atmosphere, delicate features, elaborate details, (2/3 rule composition:0.5), ultra detailed, romantic, rich deep, novuschroma, del1cate_balance style, in the style of Rembrandt. FS, vantablack <lora:style_of_Rembrandt_FLUX_135:.8> <lora:- Flux1 - vanta_black_V2.0:.6> <lora:Delicate_Balance:.3> <lora:neeeg_f1:-1> <lora:113_novuschromaFLX_1:.2> <lora:FS_v2:.4> <lora:softwhim:1>",
-   "settings": "Steps 25 · CFG 1 · Euler · 896×1152",
-   "modelHint": "Flux.1 D flux_dev",
-   "modelLabel": "Flux.1 D · flux_dev",
-   "baseModel": "Flux.1 D",
-   "likes": 45,
-   "createdAt": "2026-11-24T07:01:18.464Z",
-   "model": "flux",
-   "modelName": "FLUX",
-   "subject": "Portrait",
-   "segments": [
-    [
-     "A whimsical soft digital painting, Masterpiece,",
-     "style"
-    ],
-    [
-     "high quality,",
-     "subject"
-    ],
-    [
-     "Oil Painting,",
-     "style"
-    ],
-    [
-     "a pale frail young teen steam punk princess standing inside a labrynth,",
-     "subject"
-    ],
-    [
-     "looking saddly at the viewer,",
-     "subject"
-    ],
-    [
-     "storybook-inspired folk art with dreamlike details.",
-     "style"
-    ],
-    [
-     "the universe loves me,",
-     "subject"
-    ],
-    [
-     "she send me light of love,",
-     "light"
-    ],
-    [
-     "and I accept it,",
-     "subject"
-    ],
-    [
-     "looks like a fashion model, fantastical,",
-     "subject"
-    ],
-    [
-     "Oil painting by John Singer Sargent.",
-     "style"
-    ],
-    [
-     "focus on the girl,",
-     "camera"
-    ],
-    [
-     "Masterpiece,",
-     "style"
-    ],
-    [
-     "intricate lines,",
-     "format"
-    ],
-    [
-     "intriguing atmosphere,",
-     "mood"
-    ],
-    [
-     "delicate features,",
-     "other"
-    ],
-    [
-     "elaborate details,",
-     "other"
-    ],
-    [
-     "(2/3 rule composition:0.5),",
-     "format"
-    ],
-    [
-     "ultra detailed,",
-     "format"
-    ],
-    [
-     "romantic, rich deep, novuschroma,",
-     "other"
-    ],
-    [
-     "del1cate_balance style,",
-     "style"
-    ],
-    [
-     "in the style of Rembrandt.",
-     "style"
-    ],
-    [
-     "FS,",
-     "other"
-    ],
-    [
-     "vantablack <lora:style_of_Rembrandt_FLUX_135:.8> <lora:- Flux1 - vanta_black_V2.0:.6> <lora:Delicate_Balance:.3> <lora:neeeg_f1:-1> <lora:113_novuschromaFLX_1:.2> <lora:FS_v2:.4> <lora:softwhim:1>",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-149990794",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149990794",
-   "author": "ajalex111",
-   "authorUrl": "https://civitai.com/user/ajalex111",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e3eb143-548d-4b01-b311-f17e13b83d96/width=640/2e3eb143-548d-4b01-b311-f17e13b83d96.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e3eb143-548d-4b01-b311-f17e13b83d96/original=true/2e3eb143-548d-4b01-b311-f17e13b83d96.jpeg",
-   "width": 832,
-   "height": 1216,
-   "prompt": "A hyper-realistic full body photo image of a (toydarian, male, winged humanoid, two wing, blue skin, long snout, facial tusks, webbed feet, detailed, sci-fi art, high resolution, realistic rendering, from Star Wars Universe). He is hovering on the bridge of the spaceship cruiser. (Holding a sign that says \"Need BUZZ\":1). Lights flicker on the control panels. Through the large viewport of the bridge, the Death Star in space is visible. Scene from a star wars movie. Ambient lighting with reflections on surfaces. Hyperrealistic cinematic style, high level of detail.",
-   "settings": "Steps 30 · CFG 7 · Euler a · 832×1216",
-   "modelHint": "SDXL 1.0 ",
-   "modelLabel": "SDXL 1.0",
-   "baseModel": "SDXL 1.0",
-   "likes": 44,
-   "createdAt": "2026-11-23T17:43:02.552Z",
-   "model": "sdxl",
-   "modelName": "Stable Diffusion / SDXL",
-   "subject": "Other",
-   "segments": [
-    [
-     "A hyper-realistic full body photo image of a (toydarian,",
-     "style"
-    ],
-    [
-     "male,",
-     "subject"
-    ],
-    [
-     "winged humanoid, two wing, blue skin, long snout, facial tusks,",
-     "subject"
-    ],
-    [
-     "webbed feet, detailed,",
-     "subject"
-    ],
-    [
-     "sci-fi art,",
-     "style"
-    ],
-    [
-     "high resolution,",
-     "format"
-    ],
-    [
-     "realistic rendering,",
-     "style"
-    ],
-    [
-     "from Star Wars Universe).",
-     "subject"
-    ],
-    [
-     "He is hovering on the bridge of the spaceship cruiser.",
-     "subject"
-    ],
-    [
-     "(Holding a sign that says \"Need BUZZ\":1).",
-     "subject"
-    ],
-    [
-     "Lights flicker on the control panels.",
-     "subject"
-    ],
-    [
-     "Through the large viewport of the bridge,",
-     "subject"
-    ],
-    [
-     "the Death Star in space is visible.",
-     "subject"
-    ],
-    [
-     "Scene from a star wars movie.",
-     "subject"
-    ],
-    [
-     "Ambient lighting with reflections on surfaces.",
-     "light"
-    ],
-    [
-     "Hyperrealistic cinematic style,",
-     "style"
-    ],
-    [
-     "high level of detail.",
-     "other"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-149908088",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149908088",
-   "author": "5XTzQ",
-   "authorUrl": "https://civitai.com/user/5XTzQ",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9a5da723-a3d3-4a2c-b86b-5a1ff679156a/width=640/9a5da723-a3d3-4a2c-b86b-5a1ff679156a.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9a5da723-a3d3-4a2c-b86b-5a1ff679156a/original=true/9a5da723-a3d3-4a2c-b86b-5a1ff679156a.jpeg",
-   "width": 1728,
-   "height": 2304,
-   "prompt": "The Great Tiny World Grand Prix — Flag Race A breathtaking, ultra-detailed miniature fantasy world depicting an exciting four-team flag race inside a gigantic transparent glass terrarium. Four adorable little fantasy characters, each representing a distinct color, compete in an epic race toward the finish line. Pink character: A tiny fluffy pink creature with big sparkling eyes, wearing a pink racing scarf, carrying a bright pink flag. Energetic, cheerful, and determined. Green character: A cute little green forest goblin with leaf-shaped ears, carrying a vivid green flag. Agile and adventurous. Blue character: A tiny blue aquatic-inspired creature with translucent fins, carrying a brilliant blue flag. Clever and confident. Yellow character: A charming golden-yellow sun sprite with tiny glowing wings, carrying a vibrant yellow flag. Fast and enthusiastic. Each character races along a winding miniature track through an enchanting landscape featuring oversized mushrooms, tiny waterfalls, mossy hills, miniature bridges, colorful flowers, sparkling ponds, winding paths, and tiny wooden buildings. The four competitors are spread across different parts of the miniature landscape, each navigating their own challenging route. Their colorful flags flutter dramatically in the wind. A tiny checkered finish line stands on top of a miniature hill, with a crowd of microscopic fantasy spectators cheering. The entire scene feels like a magical civilization compressed into a tiny world. The glass terrarium is visible, with beautiful reflections and subtle atmospheric lighting. Visual style: Masterpiece miniature diorama, whimsical fantasy realism, exquisite handcrafted details, macro photography, tilt-shift depth of field, cinematic lighting, vibrant saturated colors, rich textures, playful storytelling, professional fantasy illustration, exceptional composition. The four characters must be clearly distinguishable, with Pink, Green, Blue, and Yellow equally represented. All four flags must be visible. No dominant team, no missing competitors. Highly detailed, visually captivating, magical, joyful, competition atmosphere, award-winning artwork",
-   "settings": "Seedream-V55 · 1728×2304",
-   "modelHint": "Seedream ",
-   "modelLabel": "Seedream",
-   "baseModel": "Seedream",
-   "likes": 34,
-   "createdAt": "2026-11-23T22:00:00.000Z",
-   "model": "seedream",
-   "modelName": "Seedream",
-   "subject": "3D & miniature",
-   "segments": [
-    [
-     "The Great Tiny World Grand Prix — Flag Race A breathtaking,",
-     "subject"
-    ],
-    [
-     "ultra-detailed miniature fantasy world depicting an exciting four-team flag race inside a gigantic transparent glass terrarium.",
-     "subject"
-    ],
-    [
-     "Four adorable little fantasy characters,",
-     "subject"
-    ],
-    [
-     "each representing a distinct color,",
-     "mood"
-    ],
-    [
-     "compete in an epic race toward the finish line.",
-     "subject"
-    ],
-    [
-     "Pink character:",
-     "subject"
-    ],
-    [
-     "A tiny fluffy pink creature with big sparkling eyes,",
-     "subject"
-    ],
-    [
-     "wearing a pink racing scarf,",
-     "subject"
-    ],
-    [
-     "carrying a bright pink flag. Energetic, cheerful,",
-     "subject"
-    ],
-    [
-     "and determined.",
-     "subject"
-    ],
-    [
-     "Green character:",
-     "subject"
-    ],
-    [
-     "A cute little green forest goblin with leaf-shaped ears,",
-     "subject"
-    ],
-    [
-     "carrying a vivid green flag.",
-     "subject"
-    ],
-    [
-     "Agile and adventurous.",
-     "subject"
-    ],
-    [
-     "Blue character:",
-     "subject"
-    ],
-    [
-     "A tiny blue aquatic-inspired creature with translucent fins,",
-     "subject"
-    ],
-    [
-     "carrying a brilliant blue flag.",
-     "subject"
-    ],
-    [
-     "Clever and confident.",
-     "subject"
-    ],
-    [
-     "Yellow character:",
-     "subject"
-    ],
-    [
-     "A charming golden-yellow sun sprite with tiny glowing wings,",
-     "light"
-    ],
-    [
-     "carrying a vibrant yellow flag.",
-     "mood"
-    ],
-    [
-     "Fast and enthusiastic.",
-     "subject"
-    ],
-    [
-     "Each character races along a winding miniature track through an enchanting landscape featuring oversized mushrooms,",
-     "subject"
-    ],
-    [
-     "tiny waterfalls, mossy hills,",
-     "subject"
-    ],
-    [
-     "miniature bridges,",
-     "subject"
-    ],
-    [
-     "colorful flowers,",
-     "subject"
-    ],
-    [
-     "sparkling ponds,",
-     "subject"
-    ],
-    [
-     "winding paths,",
-     "subject"
-    ],
-    [
-     "and tiny wooden buildings.",
-     "subject"
-    ],
-    [
-     "The four competitors are spread across different parts of the miniature landscape,",
-     "subject"
-    ],
-    [
-     "each navigating their own challenging route.",
-     "subject"
-    ],
-    [
-     "Their colorful flags flutter dramatically in the wind.",
-     "subject"
-    ],
-    [
-     "A tiny checkered finish line stands on top of a miniature hill,",
-     "subject"
-    ],
-    [
-     "with a crowd of microscopic fantasy spectators cheering.",
-     "subject"
-    ],
-    [
-     "The entire scene feels like a magical civilization compressed into a tiny world.",
-     "subject"
-    ],
-    [
-     "The glass terrarium is visible,",
-     "subject"
-    ],
-    [
-     "with beautiful reflections and subtle atmospheric lighting.",
-     "light"
-    ],
-    [
-     "Visual style:",
-     "style"
-    ],
-    [
-     "Masterpiece miniature diorama,",
-     "style"
-    ],
-    [
-     "whimsical fantasy realism,",
-     "mood"
-    ],
-    [
-     "exquisite handcrafted details,",
-     "other"
-    ],
-    [
-     "macro photography,",
-     "camera"
-    ],
-    [
-     "tilt-shift depth of field,",
-     "camera"
-    ],
-    [
-     "cinematic lighting,",
-     "light"
-    ],
-    [
-     "vibrant saturated colors,",
-     "mood"
-    ],
-    [
-     "rich textures,",
-     "other"
-    ],
-    [
-     "playful storytelling,",
-     "mood"
-    ],
-    [
-     "professional fantasy illustration,",
-     "style"
-    ],
-    [
-     "exceptional composition.",
-     "format"
-    ],
-    [
-     "The four characters must be clearly distinguishable, with Pink,",
-     "subject"
-    ],
-    [
-     "Green, Blue,",
-     "other"
-    ],
-    [
-     "and Yellow equally represented.",
-     "other"
-    ],
-    [
-     "All four flags must be visible.",
-     "subject"
-    ],
-    [
-     "No dominant team,",
-     "other"
-    ],
-    [
-     "no missing competitors.",
-     "other"
-    ],
-    [
-     "Highly detailed,",
-     "format"
-    ],
-    [
-     "visually captivating, magical, joyful,",
-     "other"
-    ],
-    [
-     "competition atmosphere,",
-     "mood"
-    ],
-    [
-     "award-winning artwork",
-     "style"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-150053051",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150053051",
-   "author": "NJordan",
-   "authorUrl": "https://civitai.com/user/NJordan",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/02dbbab9-49cc-4f57-b561-2c404fdf4c52/width=640/02dbbab9-49cc-4f57-b561-2c404fdf4c52.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/02dbbab9-49cc-4f57-b561-2c404fdf4c52/original=true/02dbbab9-49cc-4f57-b561-2c404fdf4c52.jpeg",
-   "width": 896,
-   "height": 1152,
-   "prompt": "A whimsical soft digital painting, Masterpiece, high quality, full body portrait, Oil Painting, Classic Disney animated film full scene about a fragile, innocent-looking teen girl wearing large full mech armor on the surface of an alien world, intricate lines, intriguing atmosphere, sharp magnificent details, delicate features, elaborate details, (2/3 rule composition:0.5), ultra detailed, romantic, Rembrandt lighting, brush strokes,  ultra detailed, romantic, Rembrandt lighting, brush stroke, lovely, del1cate_balance style, in the style of Rembrandt. novuschroma, FS, vantablack <lora:style_of_Rembrandt_FLUX_135:.6> <lora:- Flux1 - vanta_black_V2.0:.4> <lora:Delicate_Balance:.3> <lora:neeeg_f1:-1> <lora:113_novuschromaFLX_1:.2> <lora:softwhim:1> <lora:FS_v3:.2>",
-   "settings": "Steps 35 · CFG 1 · Euler · 896×1152",
-   "modelHint": "Flux.1 D flux_dev",
-   "modelLabel": "Flux.1 D · flux_dev",
-   "baseModel": "Flux.1 D",
-   "likes": 32,
-   "createdAt": "2026-11-24T06:59:09.780Z",
-   "model": "flux",
-   "modelName": "FLUX",
-   "subject": "Portrait",
-   "segments": [
-    [
-     "A whimsical soft digital painting, Masterpiece,",
-     "style"
-    ],
-    [
-     "high quality,",
-     "subject"
-    ],
-    [
-     "full body portrait,",
-     "camera"
-    ],
-    [
-     "Oil Painting,",
-     "style"
-    ],
-    [
-     "Classic Disney animated film full scene about a fragile,",
-     "subject"
-    ],
-    [
-     "innocent-looking teen girl wearing large full mech armor on the surface of an alien world,",
-     "subject"
-    ],
-    [
-     "intricate lines,",
-     "format"
-    ],
-    [
-     "intriguing atmosphere,",
-     "mood"
-    ],
-    [
-     "sharp magnificent details,",
-     "format"
-    ],
-    [
-     "delicate features,",
-     "subject"
-    ],
-    [
-     "elaborate details,",
-     "subject"
-    ],
-    [
-     "(2/3 rule composition:0.5),",
-     "format"
-    ],
-    [
-     "ultra detailed,",
-     "format"
-    ],
-    [
-     "romantic,",
-     "other"
-    ],
-    [
-     "Rembrandt lighting,",
-     "light"
-    ],
-    [
-     "brush strokes,",
-     "other"
-    ],
-    [
-     "ultra detailed,",
-     "format"
-    ],
-    [
-     "romantic,",
-     "other"
-    ],
-    [
-     "Rembrandt lighting,",
-     "light"
-    ],
-    [
-     "brush stroke, lovely,",
-     "other"
-    ],
-    [
-     "del1cate_balance style,",
-     "style"
-    ],
-    [
-     "in the style of Rembrandt.",
-     "style"
-    ],
-    [
-     "novuschroma, FS,",
-     "other"
-    ],
-    [
-     "vantablack <lora:style_of_Rembrandt_FLUX_135:.6> <lora:- Flux1 - vanta_black_V2.0:.4> <lora:Delicate_Balance:.3> <lora:neeeg_f1:-1> <lora:113_novuschromaFLX_1:.2> <lora:softwhim:1> <lora:FS_v3:.2>",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-149688033",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149688033",
-   "author": "schmede",
-   "authorUrl": "https://civitai.com/user/schmede",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/819f61e5-ffb6-472c-8779-e6c3397d8401/width=640/819f61e5-ffb6-472c-8779-e6c3397d8401.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/819f61e5-ffb6-472c-8779-e6c3397d8401/original=true/819f61e5-ffb6-472c-8779-e6c3397d8401.jpeg",
-   "width": 2752,
-   "height": 1536,
-   "prompt": "A PHOTOREALISTIC cinematic film still from the gritty live-action historical drama VIKINGS: 9th-century Scandinavia, real furs, wool, leather, iron and gold, smoke and firelight, shot on 35mm film with a shallow depth of field and fine film grain.\n\nHER: the adult woman from Image 1 — her face and her green eyes — and HER OWN HAIR, kept EXACTLY as in Image 1: her pale platinum-blonde, almost white-blonde hair in its loose, messy updo with a few loose strands — NO braids, NOT long or loose, exactly her own updo. She is unmistakably HERSELF, a real person: her own face shape, eyes, nose, brows and mouth from Image 1, and her own fair skin — her face must match Image 1 closely. Her figure as in Image 2; nothing of the school uniform in Image 2 carries over. No tattoos.\n\nAs QUEEN ASLAUG, the seer-queen of Kattegat: a long, rich dark-blue wool gown with woven gold borders, a heavy grey-and-white fur mantle over her shoulders, gold arm rings, a gold torc and a necklace of carved rune-stones.\n\nShe sits still on the carved wooden high seat of the great hall of Kattegat, carved dragon-head pillars, hanging shields, smoke and a long hearth-fire behind her, looking at the viewer with a cold, knowing, regal stare. Warm firelight and deep shadow. Medium shot, from the knees up, at eye level.\n\nANATOMY: exactly TWO arms and two hands, five fingers on each hand. Soft light on her face so her own features read clearly. Exactly one person. A grown woman in her late twenties. Natural skin texture. No text, no logos, no watermark.",
-   "settings": "2752×1536",
-   "modelHint": "Seedream ",
-   "modelLabel": "Seedream",
-   "baseModel": "Seedream",
-   "likes": 13,
-   "createdAt": "2026-11-20T22:33:10.476Z",
-   "model": "seedream",
-   "modelName": "Seedream",
-   "subject": "Character",
-   "segments": [
-    [
-     "A PHOTOREALISTIC cinematic film still from the gritty live-action historical drama VIKINGS:",
-     "style"
-    ],
-    [
-     "9th-century Scandinavia, real furs, wool, leather,",
-     "subject"
-    ],
-    [
-     "iron and gold,",
-     "subject"
-    ],
-    [
-     "smoke and firelight,",
-     "subject"
-    ],
-    [
-     "shot on 35mm film with a shallow depth of field and fine film grain.",
-     "camera"
-    ],
-    [
-     "HER:",
-     "subject"
-    ],
-    [
-     "the adult woman from Image 1 — her face and her green eyes — and HER OWN HAIR,",
-     "subject"
-    ],
-    [
-     "kept EXACTLY as in Image 1:",
-     "subject"
-    ],
-    [
-     "her pale platinum-blonde,",
-     "subject"
-    ],
-    [
-     "almost white-blonde hair in its loose,",
-     "subject"
-    ],
-    [
-     "messy updo with a few loose strands — NO braids,",
-     "subject"
-    ],
-    [
-     "NOT long or loose,",
-     "subject"
-    ],
-    [
-     "exactly her own updo.",
-     "subject"
-    ],
-    [
-     "She is unmistakably HERSELF,",
-     "subject"
-    ],
-    [
-     "a real person:",
-     "subject"
-    ],
-    [
-     "her own face shape, eyes, nose,",
-     "subject"
-    ],
-    [
-     "brows and mouth from Image 1,",
-     "subject"
-    ],
-    [
-     "and her own fair skin — her face must match Image 1 closely.",
-     "subject"
-    ],
-    [
-     "Her figure as in Image 2;",
-     "subject"
-    ],
-    [
-     "nothing of the school uniform in Image 2 carries over. No tattoos.",
-     "subject"
-    ],
-    [
-     "As QUEEN ASLAUG,",
-     "subject"
-    ],
-    [
-     "the seer-queen of Kattegat: a long,",
-     "subject"
-    ],
-    [
-     "rich dark-blue wool gown with woven gold borders,",
-     "subject"
-    ],
-    [
-     "a heavy grey-and-white fur mantle over her shoulders,",
-     "subject"
-    ],
-    [
-     "gold arm rings,",
-     "other"
-    ],
-    [
-     "a gold torc and a necklace of carved rune-stones.",
-     "subject"
-    ],
-    [
-     "She sits still on the carved wooden high seat of the great hall of Kattegat,",
-     "subject"
-    ],
-    [
-     "carved dragon-head pillars,",
-     "other"
-    ],
-    [
-     "hanging shields,",
-     "other"
-    ],
-    [
-     "smoke and a long hearth-fire behind her,",
-     "subject"
-    ],
-    [
-     "looking at the viewer with a cold, knowing, regal stare.",
-     "subject"
-    ],
-    [
-     "Warm firelight and deep shadow.",
-     "light"
-    ],
-    [
-     "Medium shot,",
-     "camera"
-    ],
-    [
-     "from the knees up,",
-     "other"
-    ],
-    [
-     "at eye level.",
-     "camera"
-    ],
-    [
-     "ANATOMY:",
-     "other"
-    ],
-    [
-     "exactly TWO arms and two hands,",
-     "subject"
-    ],
-    [
-     "five fingers on each hand.",
-     "subject"
-    ],
-    [
-     "Soft light on her face so her own features read clearly.",
-     "light"
-    ],
-    [
-     "Exactly one person.",
-     "other"
-    ],
-    [
-     "A grown woman in her late twenties.",
-     "subject"
-    ],
-    [
-     "Natural skin texture.",
-     "other"
-    ],
-    [
-     "No text,",
-     "format"
-    ],
-    [
-     "no logos, no watermark.",
-     "other"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-150103595",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150103595",
-   "author": "Nazeem_the_Hero",
-   "authorUrl": "https://civitai.com/user/Nazeem_the_Hero",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ecf3382-e9c7-4e0e-bb30-dc3be2a754bf/width=640/9ecf3382-e9c7-4e0e-bb30-dc3be2a754bf.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9ecf3382-e9c7-4e0e-bb30-dc3be2a754bf/original=true/9ecf3382-e9c7-4e0e-bb30-dc3be2a754bf.jpeg",
-   "width": 1024,
-   "height": 1024,
-   "prompt": "Clean, detailed anime illustration with crisp confident line art and flat cel shading.\nA strict two-colour palette: cyan and deep blue only, plus white and black. The image is split in two by one sharp, straight diagonal slash running from the bottom-left corner to the top-right corner. The upper-left half is cyan and white: a pale, cool, bright world. The lower-right half is orange and black: a dark, warm, intense world. The slash is a clean, sharp edge, and the two halves do not blend. Two young women stand back to back across the slash, each one entirely inside her own half, looking away from each other. In the cyan and white half: a petite, soft-looking young woman with medium-length cyan hair, soft natural layers, slightly tousled hair, delicate wispy bangs framing her forehead, a few loose strands around her cheeks. Pale cyan eyes looking down and to the side, head slightly lowered, shoulders drawn in, arms held close to her body, hands clasped in front of her, short plain nails, no makeup, a shy, quiet, unsure expression. She wears an oversized white hoodie with cyan details.,\nIn the deep blue and black half: a confident young woman She poses with a cocky, teasing expression, head tilted slightly, one eyebrow raised with a mischievous smirk. Her hair is dark with deep blue accents and messy. She wears round glasses litghly tilted, chin raised, shoulders back, one hand on her hip, dark lipstick. She wears a fitted black outfit with deep blue accents. Strong contrast: light against dark, cold against shine, shy against bold.",
-   "settings": "Steps 25 · CFG 3.5 · euler · 1024×1024",
-   "modelHint": "Qwen ",
-   "modelLabel": "Qwen",
-   "baseModel": "Qwen",
-   "likes": 2,
-   "createdAt": "2026-11-24T19:33:59.442Z",
-   "model": "qwen-image",
-   "modelName": "Qwen Image",
-   "subject": "Portrait",
-   "segments": [
-    [
-     "Clean,",
-     "subject"
-    ],
-    [
-     "detailed anime illustration with crisp confident line art and flat cel shading.",
-     "style"
-    ],
-    [
-     "A strict two-colour palette:",
-     "mood"
-    ],
-    [
-     "cyan and deep blue only,",
-     "subject"
-    ],
-    [
-     "plus white and black.",
-     "subject"
-    ],
-    [
-     "The image is split in two by one sharp,",
-     "format"
-    ],
-    [
-     "straight diagonal slash running from the bottom-left corner to the top-right corner.",
-     "subject"
-    ],
-    [
-     "The upper-left half is cyan and white: a pale,",
-     "subject"
-    ],
-    [
-     "cool,",
-     "mood"
-    ],
-    [
-     "bright world.",
-     "subject"
-    ],
-    [
-     "The lower-right half is orange and black: a dark,",
-     "subject"
-    ],
-    [
-     "warm,",
-     "mood"
-    ],
-    [
-     "intense world.",
-     "subject"
-    ],
-    [
-     "The slash is a clean,",
-     "subject"
-    ],
-    [
-     "sharp edge,",
-     "format"
-    ],
-    [
-     "and the two halves do not blend.",
-     "subject"
-    ],
-    [
-     "Two young women stand back to back across the slash,",
-     "subject"
-    ],
-    [
-     "each one entirely inside her own half,",
-     "subject"
-    ],
-    [
-     "looking away from each other.",
-     "subject"
-    ],
-    [
-     "In the cyan and white half: a petite,",
-     "subject"
-    ],
-    [
-     "soft-looking young woman with medium-length cyan hair,",
-     "subject"
-    ],
-    [
-     "soft natural layers,",
-     "subject"
-    ],
-    [
-     "slightly tousled hair,",
-     "subject"
-    ],
-    [
-     "delicate wispy bangs framing her forehead,",
-     "camera"
-    ],
-    [
-     "a few loose strands around her cheeks.",
-     "subject"
-    ],
-    [
-     "Pale cyan eyes looking down and to the side,",
-     "subject"
-    ],
-    [
-     "head slightly lowered,",
-     "other"
-    ],
-    [
-     "shoulders drawn in,",
-     "other"
-    ],
-    [
-     "arms held close to her body,",
-     "subject"
-    ],
-    [
-     "hands clasped in front of her,",
-     "subject"
-    ],
-    [
-     "short plain nails, no makeup, a shy, quiet,",
-     "subject"
-    ],
-    [
-     "unsure expression.",
-     "other"
-    ],
-    [
-     "She wears an oversized white hoodie with cyan details.,",
-     "subject"
-    ],
-    [
-     "In the deep blue and black half:",
-     "subject"
-    ],
-    [
-     "a confident young woman She poses with a cocky,",
-     "subject"
-    ],
-    [
-     "teasing expression,",
-     "other"
-    ],
-    [
-     "head tilted slightly,",
-     "other"
-    ],
-    [
-     "one eyebrow raised with a mischievous smirk.",
-     "subject"
-    ],
-    [
-     "Her hair is dark with deep blue accents and messy.",
-     "subject"
-    ],
-    [
-     "She wears round glasses litghly tilted, chin raised,",
-     "subject"
-    ],
-    [
-     "shoulders back,",
-     "other"
-    ],
-    [
-     "one hand on her hip,",
-     "subject"
-    ],
-    [
-     "dark lipstick.",
-     "other"
-    ],
-    [
-     "She wears a fitted black outfit with deep blue accents.",
-     "subject"
-    ],
-    [
-     "Strong contrast:",
-     "other"
-    ],
-    [
-     "light against dark,",
-     "light"
-    ],
-    [
-     "cold against shine,",
-     "other"
-    ],
-    [
-     "shy against bold.",
-     "other"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-150146685",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150146685",
-   "author": "wizzzyd794",
-   "authorUrl": "https://civitai.com/user/wizzzyd794",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/60fc1ab1-bb08-4068-9a9a-211b8b59f127/width=640/60fc1ab1-bb08-4068-9a9a-211b8b59f127.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/60fc1ab1-bb08-4068-9a9a-211b8b59f127/original=true/60fc1ab1-bb08-4068-9a9a-211b8b59f127.jpeg",
-   "width": 1024,
-   "height": 1024,
-   "prompt": "Cinematic textless album cover art for 'Barely There (Trench Riddim Remix)'. A solitary young woman in an oversized pale-blue trench coat and cream knit sweater standing centered inside a cavernous brutalist curved subway tunnel. The ground is submerged in a calm, mirror-like sheet of shallow water reflecting glowing concentric neon light arches of electric-cyan and deep velvet-purple lining the curved ceiling. Translucent glowing liquid water droplets hover weightlessly in mid-air around her silhouette in serene zero gravity. Concentric circular water ripples radiate from her boots across the reflective surface. Ethereal, semi-transparent double-exposure ghost silhouettes subtly peel off her figure. Moody volumetric violet fog, sharp anamorphic lighting, fine 35mm film grain, evocative melancholic EDM cinema aesthetic. Textless.",
-   "negative": "blurry, distorted, low quality, artifacts, text, watermark, logo, frame borders",
-   "settings": "Steps 8 · CFG 1 · euler · 1024×1024",
-   "modelHint": "Imagen4 Singularity-V2-x-10Eros-Max",
-   "modelLabel": "Imagen4 · Singularity-V2-x-10Eros-Max",
-   "baseModel": "Imagen4",
-   "likes": 1,
-   "createdAt": "2026-11-25T04:24:08.253Z",
-   "model": "imagen",
-   "modelName": "Imagen",
-   "subject": "Poster & type",
-   "segments": [
-    [
-     "Cinematic textless album cover art for 'Barely There (Trench Riddim Remix)'.",
-     "style"
-    ],
-    [
-     "A solitary young woman in an oversized pale-blue trench coat and cream knit sweater standing centered inside a cavernous brutalist curved subway tunnel.",
-     "subject"
-    ],
-    [
-     "The ground is submerged in a calm,",
-     "mood"
-    ],
-    [
-     "mirror-like sheet of shallow water reflecting glowing concentric neon light arches of electric-cyan and deep velvet-purple lining the curved ceiling.",
-     "light"
-    ],
-    [
-     "Translucent glowing liquid water droplets hover weightlessly in mid-air around her silhouette in serene zero gravity.",
-     "subject"
-    ],
-    [
-     "Concentric circular water ripples radiate from her boots across the reflective surface.",
-     "subject"
-    ],
-    [
-     "Ethereal,",
-     "mood"
-    ],
-    [
-     "semi-transparent double-exposure ghost silhouettes subtly peel off her figure.",
-     "subject"
-    ],
-    [
-     "Moody volumetric violet fog,",
-     "light"
-    ],
-    [
-     "sharp anamorphic lighting,",
-     "light"
-    ],
-    [
-     "fine 35mm film grain,",
-     "camera"
-    ],
-    [
-     "evocative melancholic EDM cinema aesthetic.",
-     "mood"
-    ],
-    [
-     "Textless.",
-     "other"
-    ]
-   ],
-   "addedAt": "2026-11-25T17:25:51.221Z"
-  },
-  {
-   "id": "civitai-149567911",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149567911",
-   "author": "Deus_Irae",
-   "authorUrl": "https://civitai.com/user/Deus_Irae",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d93ac97a-38cb-4abd-90e3-df2450f5014a/width=640/d93ac97a-38cb-4abd-90e3-df2450f5014a.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d93ac97a-38cb-4abd-90e3-df2450f5014a/original=true/d93ac97a-38cb-4abd-90e3-df2450f5014a.jpeg",
-   "width": 1664,
-   "height": 2432,
-   "prompt": "A graphic storybook character illustration of a cute black rabbit mage seated cross-legged on a patterned circular rug beside a tranquil desert oasis, featuring calm turquoise water, rounded sand banks, and stylized palm trees with fan-shaped fronds—all neatly contained within a vertical rectangular illustration panel centered on a flat, solid pale-clay background; her tall black bunny ears, the wide angled rim of her white wizard hat, and the curved crescent tip of her wooden staff dynamically extend and overlap outside the frame into the plain space, while she curiously examines a glowing glass orb between her paws with large golden anime-styled eyes; rendered in clean silhouettes with tactile paper and gouache texture, using a vibrant pastel desert palette, in a flat 2D decorative picture-book art style.  <lora:Detailer-KREA2:0.75> <lora:Krea2_TextFusion_Refusal_Reduction:1> <lora:Elegance_Niji_KR2:0.5> <lora:FurryToonMix_krea2:0.3> <lora:krea2_furry_0716:0.45> <lora:NV_KR2_Vantheon_epoch_10:0.4>",
-   "negative": "blurry, lowres, pixelated, low quality, worst quality, jpeg artifacts, noise, grain, compression, chromatic aberration, out of focus, plastic skin, blurry, lowres, pixelated, low quality, worst quality, jpeg artifacts, noise, grain, compression, chromatic aberration, out of focus, plastic skin,waxy skin, over-saturated colors, warped anatomy, smeared details, over-processing, composite look",
-   "settings": "Steps 8 · CFG 1 · Euler a_simple · 1664×2432",
-   "modelHint": "Krea 2 Krea2\\sickOllie_krea2.safetensors",
-   "modelLabel": "Krea 2 · Krea2\\sickOllie_krea2.safetensors",
-   "baseModel": "Krea 2",
-   "likes": 1613,
-   "createdAt": "2026-11-19T20:40:09.396Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Landscape",
-   "segments": [
-    [
-     "A graphic storybook character illustration of a cute black rabbit mage seated cross-legged on a patterned circular rug beside a tranquil desert oasis,",
-     "subject"
-    ],
-    [
-     "featuring calm turquoise water,",
-     "mood"
-    ],
-    [
-     "rounded sand banks,",
-     "subject"
-    ],
-    [
-     "and stylized palm trees with fan-shaped fronds—all neatly contained within a vertical rectangular illustration panel centered on a flat,",
-     "format"
-    ],
-    [
-     "solid pale-clay background;",
-     "format"
-    ],
-    [
-     "her tall black bunny ears,",
-     "subject"
-    ],
-    [
-     "the wide angled rim of her white wizard hat,",
-     "light"
-    ],
-    [
-     "and the curved crescent tip of her wooden staff dynamically extend and overlap outside the frame into the plain space,",
-     "subject"
-    ],
-    [
-     "while she curiously examines a glowing glass orb between her paws with large golden anime-styled eyes;",
-     "subject"
-    ],
-    [
-     "rendered in clean silhouettes with tactile paper and gouache texture,",
-     "subject"
-    ],
-    [
-     "using a vibrant pastel desert palette,",
-     "mood"
-    ],
-    [
-     "in a flat 2D decorative picture-book art style.",
-     "style"
-    ],
-    [
-     "<lora:Detailer-KREA2:0.75> <lora:Krea2_TextFusion_Refusal_Reduction:1> <lora:Elegance_Niji_KR2:0.5> <lora:FurryToonMix_krea2:0.3> <lora:krea2_furry_0716:0.45> <lora:NV_KR2_Vantheon_epoch_10:0.4>",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149692961",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149692961",
-   "author": "Wired1",
-   "authorUrl": "https://civitai.com/user/Wired1",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3393a4cf-d56f-42fe-a890-117d67744d50/width=640/3393a4cf-d56f-42fe-a890-117d67744d50.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3393a4cf-d56f-42fe-a890-117d67744d50/original=true/3393a4cf-d56f-42fe-a890-117d67744d50.jpeg",
-   "width": 1664,
-   "height": 2496,
-   "prompt": "Cinematic anime illustration, dimensional painted shading, richly detailed surroundings, warm intimate atmosphere, high contrast between amber firelight and cold blue winter twilight. Inside a small stone cottage at the edge of a snowy forest, an adult woman curls up comfortably in a deep, worn armchair beside a crackling fireplace. She wears an oversized wool sweater and thick knitted socks, her legs tucked beneath a soft blanket. An open book rests in her lap, one hand loosely holding its pages, a sleeping cat nestled against her side. Her expression is peaceful and slightly drowsy.\nA steaming ceramic mug sits within easy reach on a small wooden side table cluttered with a few well-read books. A second empty armchair is drawn close beside hers, angled toward the hearth, with another mug waiting on a little table. Tall bookshelves crowded with mismatched books, exposed wooden beams, rough stone walls, a woven rug, and a basket of firewood give the room a comfortably lived-in feeling. Soft firelight illuminates her face, the cat’s fur, and the folds of the blanket.\nThrough a large window beside the chairs, gentle snow falls over a small cottage garden and dark evergreen trees. Frost gathers along the edges of the glass, the snowy landscape glowing pale blue in the fading daylight. Medium-wide composition viewed from within the room, the woman and fireplace forming the main focus, the window framing the winter forest beyond. Quiet domestic warmth, sheltered and unhurried, subtle magical storybook charm, finely detailed textures, beautiful atmospheric lighting.",
-   "settings": "Steps 10 · CFG 1 · Euler · 1664×2496",
-   "modelHint": "Krea 2 vxpKrea2Nsfw_beta31INT8",
-   "modelLabel": "Krea 2 · vxpKrea2Nsfw_beta31INT8",
-   "baseModel": "Krea 2",
-   "likes": 1436,
-   "createdAt": "2026-11-21T22:00:00.000Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Architecture",
-   "segments": [
-    [
-     "Cinematic anime illustration,",
-     "style"
-    ],
-    [
-     "dimensional painted shading,",
-     "style"
-    ],
-    [
-     "richly detailed surroundings,",
-     "subject"
-    ],
-    [
-     "warm intimate atmosphere,",
-     "mood"
-    ],
-    [
-     "high contrast between amber firelight and cold blue winter twilight.",
-     "subject"
-    ],
-    [
-     "Inside a small stone cottage at the edge of a snowy forest,",
-     "subject"
-    ],
-    [
-     "an adult woman curls up comfortably in a deep,",
-     "subject"
-    ],
-    [
-     "worn armchair beside a crackling fireplace.",
-     "subject"
-    ],
-    [
-     "She wears an oversized wool sweater and thick knitted socks,",
-     "subject"
-    ],
-    [
-     "her legs tucked beneath a soft blanket.",
-     "subject"
-    ],
-    [
-     "An open book rests in her lap,",
-     "subject"
-    ],
-    [
-     "one hand loosely holding its pages,",
-     "subject"
-    ],
-    [
-     "a sleeping cat nestled against her side.",
-     "subject"
-    ],
-    [
-     "Her expression is peaceful and slightly drowsy.",
-     "mood"
-    ],
-    [
-     "A steaming ceramic mug sits within easy reach on a small wooden side table cluttered with a few well-read books.",
-     "subject"
-    ],
-    [
-     "A second empty armchair is drawn close beside hers,",
-     "subject"
-    ],
-    [
-     "angled toward the hearth,",
-     "subject"
-    ],
-    [
-     "with another mug waiting on a little table.",
-     "subject"
-    ],
-    [
-     "Tall bookshelves crowded with mismatched books,",
-     "subject"
-    ],
-    [
-     "exposed wooden beams,",
-     "other"
-    ],
-    [
-     "rough stone walls, a woven rug,",
-     "subject"
-    ],
-    [
-     "and a basket of firewood give the room a comfortably lived-in feeling.",
-     "subject"
-    ],
-    [
-     "Soft firelight illuminates her face,",
-     "subject"
-    ],
-    [
-     "the cat’s fur,",
-     "other"
-    ],
-    [
-     "and the folds of the blanket.",
-     "subject"
-    ],
-    [
-     "Through a large window beside the chairs,",
-     "subject"
-    ],
-    [
-     "gentle snow falls over a small cottage garden and dark evergreen trees.",
-     "subject"
-    ],
-    [
-     "Frost gathers along the edges of the glass,",
-     "subject"
-    ],
-    [
-     "the snowy landscape glowing pale blue in the fading daylight.",
-     "light"
-    ],
-    [
-     "Medium-wide composition viewed from within the room,",
-     "format"
-    ],
-    [
-     "the woman and fireplace forming the main focus,",
-     "camera"
-    ],
-    [
-     "the window framing the winter forest beyond.",
-     "camera"
-    ],
-    [
-     "Quiet domestic warmth,",
-     "other"
-    ],
-    [
-     "sheltered and unhurried,",
-     "other"
-    ],
-    [
-     "subtle magical storybook charm,",
-     "other"
-    ],
-    [
-     "finely detailed textures,",
-     "other"
-    ],
-    [
-     "beautiful atmospheric lighting.",
-     "light"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149414769",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149414769",
-   "author": "strange_studios",
-   "authorUrl": "https://civitai.com/user/strange_studios",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bea5af31-63eb-4e74-9c65-683463b487cb/width=640/bea5af31-63eb-4e74-9c65-683463b487cb.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bea5af31-63eb-4e74-9c65-683463b487cb/original=true/bea5af31-63eb-4e74-9c65-683463b487cb.jpeg",
-   "width": 2048,
-   "height": 3072,
-   "prompt": "Cinematic wide-angle shot of a majestic, intricate gothic castle crafted from shimmering azure stone, centered in the frame. In the foreground, a diverse company of elite knights in ornate cobalt-colored plate armor stand in perfect formation, with hands placed firmly over their hearts. Above the castle, a massive, majestic blue dragon with translucent wings soars through a twilight sky. The scene is bathed in a cool, ethereal blue bioluminescent glow, with tattered blue banners fluttering in the wind. Photorealistic, 8k resolution, dramatic volumetric lighting, epic fantasy aesthetic, highly detailed textures, cinematic depth of field.",
-   "settings": "Steps 8 · CFG 1 · Euler · 1024×1536",
-   "modelHint": "Krea 2 krea2SATIORImitationOf_krea2SATIorv3_fp8",
-   "modelLabel": "Krea 2 · krea2SATIORImitationOf_krea2SATIorv3_fp8",
-   "baseModel": "Krea 2",
-   "likes": 1221,
-   "createdAt": "2026-11-18T22:00:00.000Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Character",
-   "segments": [
-    [
-     "Cinematic wide-angle shot of a majestic,",
-     "camera"
-    ],
-    [
-     "intricate gothic castle crafted from shimmering azure stone,",
-     "format"
-    ],
-    [
-     "centered in the frame.",
-     "format"
-    ],
-    [
-     "In the foreground,",
-     "subject"
-    ],
-    [
-     "a diverse company of elite knights in ornate cobalt-colored plate armor stand in perfect formation,",
-     "subject"
-    ],
-    [
-     "with hands placed firmly over their hearts.",
-     "subject"
-    ],
-    [
-     "Above the castle, a massive,",
-     "subject"
-    ],
-    [
-     "majestic blue dragon with translucent wings soars through a twilight sky.",
-     "subject"
-    ],
-    [
-     "The scene is bathed in a cool,",
-     "mood"
-    ],
-    [
-     "ethereal blue bioluminescent glow,",
-     "light"
-    ],
-    [
-     "with tattered blue banners fluttering in the wind.",
-     "subject"
-    ],
-    [
-     "Photorealistic,",
-     "style"
-    ],
-    [
-     "8k resolution,",
-     "format"
-    ],
-    [
-     "dramatic volumetric lighting,",
-     "light"
-    ],
-    [
-     "epic fantasy aesthetic,",
-     "style"
-    ],
-    [
-     "highly detailed textures,",
-     "format"
-    ],
-    [
-     "cinematic depth of field.",
-     "camera"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149643539",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149643539",
-   "author": "DiabolicX",
-   "authorUrl": "https://civitai.com/user/DiabolicX",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ea921857-dc54-4129-959d-c3ec9a329373/width=640/ea921857-dc54-4129-959d-c3ec9a329373.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ea921857-dc54-4129-959d-c3ec9a329373/original=true/ea921857-dc54-4129-959d-c3ec9a329373.jpeg",
-   "width": 3584,
-   "height": 4608,
-   "prompt": "Draft ink dbx,Dark graphic novel illustration and gritty concept art, bold black ink outlines, scratched armor textures. A futuristic cyber-ninja crouched on the edge of a towering skyscraper gargoyle at night, looking down over a sprawling cyberpunk megacity shrouded in rain and neon haze, glowing katana strapped across his back. Warm orange and crimson holographic signs illuminating one side of his sleek carbon mask against deep teal night fog and dark slate shadows, dramatic bird's-eye cinematic perspective.",
-   "settings": "Steps 20 · CFG 1 · Euler · 896×1152",
-   "modelHint": "Krea 2 Turbo krea2TurboOfficialComfy_krea2TurboBf16",
-   "modelLabel": "Krea 2 Turbo · krea2TurboOfficialComfy_krea2TurboBf16",
-   "baseModel": "Krea 2 Turbo",
-   "likes": 1169,
-   "createdAt": "2026-11-20T22:00:00.000Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Architecture",
-   "segments": [
-    [
-     "Draft ink dbx,Dark graphic novel illustration and gritty concept art,",
-     "style"
-    ],
-    [
-     "bold black ink outlines,",
-     "style"
-    ],
-    [
-     "scratched armor textures.",
-     "subject"
-    ],
-    [
-     "A futuristic cyber-ninja crouched on the edge of a towering skyscraper gargoyle at night,",
-     "light"
-    ],
-    [
-     "looking down over a sprawling cyberpunk megacity shrouded in rain and neon haze,",
-     "light"
-    ],
-    [
-     "glowing katana strapped across his back.",
-     "light"
-    ],
-    [
-     "Warm orange and crimson holographic signs illuminating one side of his sleek carbon mask against deep teal night fog and dark slate shadows,",
-     "light"
-    ],
-    [
-     "dramatic bird's-eye cinematic perspective.",
-     "mood"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149529367",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149529367",
-   "author": "Moonbear_AIArt",
-   "authorUrl": "https://civitai.com/user/Moonbear_AIArt",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5ce640b-3dc8-41c3-a6c4-a2c2ac3effbc/width=640/b5ce640b-3dc8-41c3-a6c4-a2c2ac3effbc.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5ce640b-3dc8-41c3-a6c4-a2c2ac3effbc/original=true/b5ce640b-3dc8-41c3-a6c4-a2c2ac3effbc.jpeg",
-   "width": 1416,
-   "height": 1824,
-   "prompt": "Breathtaking fine art editorial photography, an extraordinarily beautiful woman with flowing dark hair, luminous eyes, elegant facial features and a powerful unwavering gaze, intimate cinematic portrait. She wears a minimalist black sculptural dress with subtle golden jewelry. A translucent wall of smoky glass separates her from the viewer, fractured into delicate branching cracks, while her face remains completely untouched and flawless. Brilliant orange light bursts through the fractures, illuminating her face with radiant amber highlights and casting intricate reflections across her skin. One hand rests gently against the glass, fingers gracefully extended, her expression confident, composed and fearless. Deep charcoal background, glowing orange particles suspended in darkness, sophisticated chiaroscuro, rich cinematic shadows, stunning light refraction, luxurious high fashion photography, exceptional realistic textures, dramatic visual storytelling through symbolism, strong emotional presence. Elegant vertical poster composition with generous negative space. Large perfectly readable ivory headline at the top: \"Orange the World 2026\". Directly underneath, smaller elegant orange typography: \"Art for Dignity\". Only these two text elements, no logos, no graphic violence. <lora:HollowlightCinematicDreamRealism:0.75>,",
-   "settings": "Steps 8 · CFG 1 · Euler · 1050×1350",
-   "modelHint": "Krea 2 Turbo krea2_turbo_fp8_scaled",
-   "modelLabel": "Krea 2 Turbo · krea2_turbo_fp8_scaled",
-   "baseModel": "Krea 2 Turbo",
-   "likes": 1083,
-   "createdAt": "2026-11-19T11:46:50.672Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Poster & type",
-   "segments": [
-    [
-     "Breathtaking fine art editorial photography,",
-     "style"
-    ],
-    [
-     "an extraordinarily beautiful woman with flowing dark hair,",
-     "subject"
-    ],
-    [
-     "luminous eyes,",
-     "subject"
-    ],
-    [
-     "elegant facial features and a powerful unwavering gaze,",
-     "subject"
-    ],
-    [
-     "intimate cinematic portrait.",
-     "style"
-    ],
-    [
-     "She wears a minimalist black sculptural dress with subtle golden jewelry.",
-     "format"
-    ],
-    [
-     "A translucent wall of smoky glass separates her from the viewer,",
-     "subject"
-    ],
-    [
-     "fractured into delicate branching cracks,",
-     "subject"
-    ],
-    [
-     "while her face remains completely untouched and flawless.",
-     "subject"
-    ],
-    [
-     "Brilliant orange light bursts through the fractures,",
-     "light"
-    ],
-    [
-     "illuminating her face with radiant amber highlights and casting intricate reflections across her skin.",
-     "light"
-    ],
-    [
-     "One hand rests gently against the glass,",
-     "subject"
-    ],
-    [
-     "fingers gracefully extended,",
-     "subject"
-    ],
-    [
-     "her expression confident,",
-     "subject"
-    ],
-    [
-     "composed and fearless.",
-     "subject"
-    ],
-    [
-     "Deep charcoal background,",
-     "format"
-    ],
-    [
-     "glowing orange particles suspended in darkness,",
-     "light"
-    ],
-    [
-     "sophisticated chiaroscuro,",
-     "light"
-    ],
-    [
-     "rich cinematic shadows,",
-     "light"
-    ],
-    [
-     "stunning light refraction,",
-     "light"
-    ],
-    [
-     "luxurious high fashion photography,",
-     "style"
-    ],
-    [
-     "exceptional realistic textures,",
-     "style"
-    ],
-    [
-     "dramatic visual storytelling through symbolism,",
-     "mood"
-    ],
-    [
-     "strong emotional presence.",
-     "other"
-    ],
-    [
-     "Elegant vertical poster composition with generous negative space.",
-     "format"
-    ],
-    [
-     "Large perfectly readable ivory headline at the top:",
-     "subject"
-    ],
-    [
-     "\"Orange the World 2026\".",
-     "other"
-    ],
-    [
-     "Directly underneath,",
-     "other"
-    ],
-    [
-     "smaller elegant orange typography:",
-     "other"
-    ],
-    [
-     "\"Art for Dignity\".",
-     "style"
-    ],
-    [
-     "Only these two text elements, no logos,",
-     "subject"
-    ],
-    [
-     "no graphic violence.",
-     "other"
-    ],
-    [
-     "<lora:HollowlightCinematicDreamRealism:0.75>,",
-     "other"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149480193",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149480193",
-   "author": "thecorruptme",
-   "authorUrl": "https://civitai.com/user/thecorruptme",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/48f32c0c-2c88-4e23-9739-58061d8f3290/width=640/48f32c0c-2c88-4e23-9739-58061d8f3290.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/48f32c0c-2c88-4e23-9739-58061d8f3290/original=true/48f32c0c-2c88-4e23-9739-58061d8f3290.jpeg",
-   "width": 1440,
-   "height": 1920,
-   "prompt": "<lora:Afterlight_v1:0.4><lora:training_12100319-20261002235453934-1nna:1><lora:training_191944-20260706120033379:1><lora:TextFusion_Refusal_Reduction Krea2:1><lora:pjred_r32:1.2><lora:training_12100319-20261113090930523-1yzd:1>\npjred, DARKWERKS, gothic, dark fantasy, detailed brushwork, oil painting,  A 4:3 waist-up cel-shaded illustration of a red-robed wizard casually showing off his gold rings. His hooded head sits on the right half of the frame. Two tiny pale-white eyes peer out from the pitch-black hood opening, widely spaced and barely luminous. A broad fold of bright scarlet cloth frames the black interior and rises to a soft triangular peak, fully visible in the frame.\nOn the left, the wizard holds his right hand upright close to the viewer, wrist straight, back of the hand facing the camera so the ring faces are clearly visible. His four fingers extend upward at slightly different heights with relaxed gaps between them. The thumb angles inward toward his chest. His hand has smooth ivory-white skin, rounded fingertips, short pale nails, and a few crisp ink lines across the knuckles. Thick polished gold bands sit low on his fingers. One carries a small emerald, another a ruby, and a chunky round gold signet catches the light. His scarlet sleeve bunches loosely around a stack of gold bangles. His opposite forearm rests horizontally across his chest beneath layered gold chains.\nClean black ink contours, bold flat scarlet and vermilion, angular burgundy cel shadows, and bright frontal light that keeps the entire raised hand readable. Small white glints on the gold. Plain light-gray background. The wizard holds the pose with the easy confidence of someone who knows you’ve already noticed the jewelry.",
-   "settings": "Steps 9 · CFG 1 · Euler · 1440×1920",
-   "modelHint": "Krea 2 Turbo krea2Turbo_v10_bf16",
-   "modelLabel": "Krea 2 Turbo · krea2Turbo_v10_bf16",
-   "baseModel": "Krea 2 Turbo",
-   "likes": 1067,
-   "createdAt": "2026-11-19T00:02:27.397Z",
-   "model": "krea",
-   "modelName": "Krea",
-   "subject": "Architecture",
-   "segments": [
-    [
-     "<lora:Afterlight_v1:0.4><lora:training_12100319-20261002235453934-1nna:1><lora:training_191944-20260706120033379:1><lora:TextFusion_Refusal_Reduction Krea2:1><lora:pjred_r32:1.2><lora:training_12100319-20261113090930523-1yzd:1> pjred,",
-     "subject"
-    ],
-    [
-     "DARKWERKS, gothic, dark fantasy,",
-     "subject"
-    ],
-    [
-     "detailed brushwork,",
-     "subject"
-    ],
-    [
-     "oil painting,",
-     "style"
-    ],
-    [
-     "A 4:3 waist-up cel-shaded illustration of a red-robed wizard casually showing off his gold rings.",
-     "style"
-    ],
-    [
-     "His hooded head sits on the right half of the frame.",
-     "subject"
-    ],
-    [
-     "Two tiny pale-white eyes peer out from the pitch-black hood opening,",
-     "subject"
-    ],
-    [
-     "widely spaced and barely luminous.",
-     "subject"
-    ],
-    [
-     "A broad fold of bright scarlet cloth frames the black interior and rises to a soft triangular peak,",
-     "subject"
-    ],
-    [
-     "fully visible in the frame. On the left,",
-     "subject"
-    ],
-    [
-     "the wizard holds his right hand upright close to the viewer,",
-     "subject"
-    ],
-    [
-     "wrist straight,",
-     "subject"
-    ],
-    [
-     "back of the hand facing the camera so the ring faces are clearly visible.",
-     "subject"
-    ],
-    [
-     "His four fingers extend upward at slightly different heights with relaxed gaps between them.",
-     "subject"
-    ],
-    [
-     "The thumb angles inward toward his chest.",
-     "subject"
-    ],
-    [
-     "His hand has smooth ivory-white skin,",
-     "subject"
-    ],
-    [
-     "rounded fingertips,",
-     "other"
-    ],
-    [
-     "short pale nails,",
-     "other"
-    ],
-    [
-     "and a few crisp ink lines across the knuckles.",
-     "style"
-    ],
-    [
-     "Thick polished gold bands sit low on his fingers.",
-     "subject"
-    ],
-    [
-     "One carries a small emerald,",
-     "subject"
-    ],
-    [
-     "another a ruby,",
-     "other"
-    ],
-    [
-     "and a chunky round gold signet catches the light.",
-     "light"
-    ],
-    [
-     "His scarlet sleeve bunches loosely around a stack of gold bangles.",
-     "subject"
-    ],
-    [
-     "His opposite forearm rests horizontally across his chest beneath layered gold chains.",
-     "subject"
-    ],
-    [
-     "Clean black ink contours,",
-     "style"
-    ],
-    [
-     "bold flat scarlet and vermilion,",
-     "subject"
-    ],
-    [
-     "angular burgundy cel shadows,",
-     "light"
-    ],
-    [
-     "and bright frontal light that keeps the entire raised hand readable.",
-     "light"
-    ],
-    [
-     "Small white glints on the gold.",
-     "subject"
-    ],
-    [
-     "Plain light-gray background.",
-     "light"
-    ],
-    [
-     "The wizard holds the pose with the easy confidence of someone who knows you’ve already noticed the jewelry.",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149387084",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149387084",
-   "author": "Bunnykiin",
-   "authorUrl": "https://civitai.com/user/Bunnykiin",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9478f69c-baaf-42b7-877b-66c3d29ceab5/width=640/9478f69c-baaf-42b7-877b-66c3d29ceab5.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/9478f69c-baaf-42b7-877b-66c3d29ceab5/original=true/9478f69c-baaf-42b7-877b-66c3d29ceab5.jpeg",
-   "width": 1008,
-   "height": 1344,
-   "prompt": "Create a vertical 2-koma manga comic ,with a clean layout and border: one smaller panel on top, and one large full-width panel occupying the entire bottom half.\n1st panel (top  half): Ayumi from the character reference is holding and look at almost fully open disc case with cover from first reference image on right side. Use a slightly tilted Dutch-angle camera, looking toward from the front. Her eyes are fixed on the disc case. Her expression is visibly concerned and increasingly bewildered, as if she's discovering something unbelievable. white background.\n2nd panel (bottom half): pov holding a open empty disc case of GTA VI game",
-   "settings": "GPT-Image-2.5-sunburst · 1008×1344",
-   "modelHint": "OpenAI ",
-   "modelLabel": "OpenAI",
-   "baseModel": "OpenAI",
-   "likes": 334,
-   "createdAt": "2026-11-18T02:10:24.851Z",
-   "model": "gpt-image",
-   "modelName": "GPT Image",
-   "subject": "Illustration",
-   "segments": [
-    [
-     "Create a vertical 2-koma manga comic ,with a clean layout and border:",
-     "format"
-    ],
-    [
-     "one smaller panel on top,",
-     "subject"
-    ],
-    [
-     "and one large full-width panel occupying the entire bottom half.",
-     "subject"
-    ],
-    [
-     "1st panel (top half):",
-     "subject"
-    ],
-    [
-     "Ayumi from the character reference is holding and look at almost fully open disc case with cover from first reference image on right side.",
-     "subject"
-    ],
-    [
-     "Use a slightly tilted Dutch-angle camera,",
-     "camera"
-    ],
-    [
-     "looking toward from the front.",
-     "subject"
-    ],
-    [
-     "Her eyes are fixed on the disc case.",
-     "subject"
-    ],
-    [
-     "Her expression is visibly concerned and increasingly bewildered,",
-     "subject"
-    ],
-    [
-     "as if she's discovering something unbelievable.",
-     "subject"
-    ],
-    [
-     "white background.",
-     "format"
-    ],
-    [
-     "2nd panel (bottom half):",
-     "other"
-    ],
-    [
-     "pov holding a open empty disc case of GTA VI game",
-     "camera"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149939039",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149939039",
-   "author": "samson4617",
-   "authorUrl": "https://civitai.com/user/samson4617",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ad40b0e0-b021-4e14-95d3-9ab82a829676/width=640/ad40b0e0-b021-4e14-95d3-9ab82a829676.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ad40b0e0-b021-4e14-95d3-9ab82a829676/original=true/ad40b0e0-b021-4e14-95d3-9ab82a829676.jpeg",
-   "width": 2752,
-   "height": 1536,
-   "prompt": "An ultra high quality remake of the source image, with the composition unchanged.",
-   "settings": "GoogleNanoBanana21 · 2752×1536",
-   "modelHint": "Nano Banana ",
-   "modelLabel": "Nano Banana",
-   "baseModel": "Nano Banana",
-   "likes": 64,
-   "createdAt": "2026-11-23T05:44:26.994Z",
-   "model": "nano-banana",
-   "modelName": "Nano Banana (Gemini Image)",
-   "subject": "Other",
-   "segments": [
-    [
-     "An ultra high quality remake of the source image,",
-     "subject"
-    ],
-    [
-     "with the composition unchanged.",
-     "format"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149795993",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149795993",
-   "author": "Ai_0_iA",
-   "authorUrl": "https://civitai.com/user/Ai_0_iA",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/40c1fd3a-ced1-41fb-b190-8cd3982394fa/width=640/40c1fd3a-ced1-41fb-b190-8cd3982394fa.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/40c1fd3a-ced1-41fb-b190-8cd3982394fa/original=true/40c1fd3a-ced1-41fb-b190-8cd3982394fa.jpeg",
-   "width": 768,
-   "height": 1344,
-   "prompt": "ikebana_world, marigolds, coriander, stone vase",
-   "negative": "worst quality, bad anatomy, watermark, jpeg artifact,\nextra fingers, bad hands, fused limbs, blurry, lowres,",
-   "settings": "Steps 25 · CFG 3.5 · Euler a · 768×1344",
-   "modelHint": "SDXL 1.0 ",
-   "modelLabel": "SDXL 1.0",
-   "baseModel": "SDXL 1.0",
-   "likes": 58,
-   "createdAt": "2026-11-21T22:54:04.565Z",
-   "model": "sdxl",
-   "modelName": "Stable Diffusion / SDXL",
-   "subject": "Other",
-   "segments": [
-    [
-     "ikebana_world, marigolds, coriander, stone vase",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-150031210",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/150031210",
-   "author": "keepernobody",
-   "authorUrl": "https://civitai.com/user/keepernobody",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/63e3d3a9-0955-45d9-b97e-a9acd7ec39d9/width=640/63e3d3a9-0955-45d9-b97e-a9acd7ec39d9.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/63e3d3a9-0955-45d9-b97e-a9acd7ec39d9/original=true/63e3d3a9-0955-45d9-b97e-a9acd7ec39d9.jpeg",
-   "width": 896,
-   "height": 1200,
-   "prompt": "Create a cinematic, 2-panel comic strip 1st being a pov of talking to  a axolotl sitting in a horse and carriage like in skyrim saying \"Hey, you. You’re finally awake. You were trying to get featured on the homepage, right? Walked right into the ignored section\" then 2nd panel is a pov of the other side of the same seat talking to a jawa and the jawa is saying while looking to the left \"D**n you Stormcloaks. Civitai was fine until you came along.\"",
-   "settings": "GoogleNanoBanana21 · 896×1200",
-   "modelHint": "Nano Banana ",
-   "modelLabel": "Nano Banana",
-   "baseModel": "Nano Banana",
-   "likes": 51,
-   "createdAt": "2026-11-24T02:21:10.071Z",
-   "model": "nano-banana",
-   "modelName": "Nano Banana (Gemini Image)",
-   "subject": "Illustration",
-   "segments": [
-    [
-     "Create a cinematic,",
-     "style"
-    ],
-    [
-     "2-panel comic strip 1st being a pov of talking to a axolotl sitting in a horse and carriage like in skyrim saying \"Hey,",
-     "subject"
-    ],
-    [
-     "you.",
-     "subject"
-    ],
-    [
-     "You’re finally awake.",
-     "subject"
-    ],
-    [
-     "You were trying to get featured on the homepage, right?",
-     "subject"
-    ],
-    [
-     "Walked right into the ignored section\" then 2nd panel is a pov of the other side of the same seat talking to a jawa and the jawa is saying while looking to the left \"D**n you Stormcloaks.",
-     "subject"
-    ],
-    [
-     "Civitai was fine until you came along.\"",
-     "subject"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
-  },
-  {
-   "id": "civitai-149914814",
-   "source": "civitai",
-   "sourceUrl": "https://civitai.com/images/149914814",
-   "author": "schmede",
-   "authorUrl": "https://civitai.com/user/schmede",
-   "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7d63edcc-74c4-4acd-8968-6f0297e0f452/width=640/7d63edcc-74c4-4acd-8968-6f0297e0f452.jpeg",
-   "imageFull": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7d63edcc-74c4-4acd-8968-6f0297e0f452/original=true/7d63edcc-74c4-4acd-8968-6f0297e0f452.jpeg",
-   "width": 2560,
-   "height": 1440,
-   "prompt": "Draconia as Screaming Mantis (MGS4 Beauty and the Beast Unit), photoreal, helmet off, six mechanical spider arms with red-light puppet strings and two marionette dolls, hovering in a dark command centre, cold eerie stare. Close medium shot from the knees up.",
-   "settings": "2560×1440",
-   "modelHint": "Seedream ",
-   "modelLabel": "Seedream",
-   "baseModel": "Seedream",
-   "likes": 21,
-   "createdAt": "2026-11-23T00:55:59.267Z",
-   "model": "seedream",
-   "modelName": "Seedream",
-   "subject": "Other",
-   "segments": [
-    [
-     "Draconia as Screaming Mantis (MGS4 Beauty and the Beast Unit),",
-     "subject"
-    ],
-    [
-     "photoreal, helmet off,",
-     "subject"
-    ],
-    [
-     "six mechanical spider arms with red-light puppet strings and two marionette dolls,",
-     "light"
-    ],
-    [
-     "hovering in a dark command centre,",
-     "subject"
-    ],
-    [
-     "cold eerie stare.",
-     "mood"
-    ],
-    [
-     "Close medium shot from the knees up.",
-     "camera"
-    ]
-   ],
-   "addedAt": "2026-11-24T17:58:17.309Z"
   }
  ]
 }
